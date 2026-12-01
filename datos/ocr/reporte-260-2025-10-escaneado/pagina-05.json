@@ -1,0 +1,2032 @@
+[
+ {
+  "renglon": 1,
+  "texto": "Reporte Mensual de Conflictos Sociales N.º 26o - Octubre 2025",
+  "fragmentos": [
+   {
+    "texto": "Reporte Mensual de Conflictos Sociales N.º 26o - Octubre 2025",
+    "caja": [
+     867.0,
+     106.0,
+     1499.0,
+     138.0
+    ],
+    "confianza": 0.9769852161407471
+   }
+  ]
+ },
+ {
+  "renglon": 2,
+  "texto": "N° | Fecha | Medida | Actores | Lugar | Demanda",
+  "fragmentos": [
+   {
+    "texto": "N°",
+    "caja": [
+     180.0,
+     181.0,
+     209.0,
+     207.0
+    ],
+    "confianza": 0.9036098718643188
+   },
+   {
+    "texto": "Fecha",
+    "caja": [
+     294.0,
+     178.0,
+     364.0,
+     211.0
+    ],
+    "confianza": 0.9999961853027344
+   },
+   {
+    "texto": "Medida",
+    "caja": [
+     477.0,
+     181.0,
+     555.0,
+     210.0
+    ],
+    "confianza": 0.9999938011169434
+   },
+   {
+    "texto": "Actores",
+    "caja": [
+     738.0,
+     183.0,
+     820.0,
+     211.0
+    ],
+    "confianza": 0.9339393377304077
+   },
+   {
+    "texto": "Lugar",
+    "caja": [
+     1019.0,
+     185.0,
+     1084.0,
+     214.0
+    ],
+    "confianza": 0.9999898076057434
+   },
+   {
+    "texto": "Demanda",
+    "caja": [
+     1297.0,
+     184.0,
+     1397.0,
+     214.0
+    ],
+    "confianza": 0.9999920725822449
+   }
+  ]
+ },
+ {
+  "renglon": 3,
+  "texto": "el | CP",
+  "fragmentos": [
+   {
+    "texto": "el",
+    "caja": [
+     1171.0,
+     217.0,
+     1196.0,
+     240.0
+    ],
+    "confianza": 0.9999437928199768
+   },
+   {
+    "texto": "CP",
+    "caja": [
+     1485.0,
+     215.0,
+     1523.0,
+     243.0
+    ],
+    "confianza": 0.9997838735580444
+   }
+  ]
+ },
+ {
+  "renglon": 4,
+  "texto": "Chocán.",
+  "fragmentos": [
+   {
+    "texto": "Chocán.",
+    "caja": [
+     1172.0,
+     241.0,
+     1256.0,
+     266.0
+    ],
+    "confianza": 0.9984626770019531
+   }
+  ]
+ },
+ {
+  "renglon": 5,
+  "texto": "Rechazo a la presencia y eventual",
+  "fragmentos": [
+   {
+    "texto": "Rechazo a la presencia y eventual",
+    "caja": [
+     1171.0,
+     266.0,
+     1520.0,
+     293.0
+    ],
+    "confianza": 0.9769024848937988
+   }
+  ]
+ },
+ {
+  "renglon": 6,
+  "texto": "252 | 30/10/2025 | Concentración | Población local | Huanchaco, La | Trujillo, | candidatura presidencial de la",
+  "fragmentos": [
+   {
+    "texto": "252",
+    "caja": [
+     173.0,
+     301.0,
+     216.0,
+     325.0
+    ],
+    "confianza": 0.9999989867210388
+   },
+   {
+    "texto": "30/10/2025",
+    "caja": [
+     272.0,
+     300.0,
+     387.0,
+     325.0
+    ],
+    "confianza": 0.9999974966049194
+   },
+   {
+    "texto": "Concentración",
+    "caja": [
+     441.0,
+     301.0,
+     590.0,
+     329.0
+    ],
+    "confianza": 0.9999745488166809
+   },
+   {
+    "texto": "Población local",
+    "caja": [
+     626.0,
+     301.0,
+     780.0,
+     329.0
+    ],
+    "confianza": 0.9998389482498169
+   },
+   {
+    "texto": "Huanchaco, La",
+    "caja": [
+     973.0,
+     304.0,
+     1128.0,
+     332.0
+    ],
+    "confianza": 0.9988461136817932
+   },
+   {
+    "texto": "Trujillo,",
+    "caja": [
+     1011.0,
+     278.0,
+     1090.0,
+     310.0
+    ],
+    "confianza": 0.998889684677124
+   },
+   {
+    "texto": "candidatura presidencial de la",
+    "caja": [
+     1171.0,
+     293.0,
+     1521.0,
+     319.0
+    ],
+    "confianza": 0.9848087430000305
+   }
+  ]
+ },
+ {
+  "renglon": 7,
+  "texto": "Libertad | lideresa del partido \"Fuerza",
+  "fragmentos": [
+   {
+    "texto": "Libertad",
+    "caja": [
+     1008.0,
+     330.0,
+     1094.0,
+     355.0
+    ],
+    "confianza": 0.9999948143959045
+   },
+   {
+    "texto": "lideresa del partido \"Fuerza",
+    "caja": [
+     1169.0,
+     317.0,
+     1522.0,
+     345.0
+    ],
+    "confianza": 0.9948683977127075
+   }
+  ]
+ },
+ {
+  "renglon": 8,
+  "texto": "Popular\"",
+  "fragmentos": [
+   {
+    "texto": "Popular\"",
+    "caja": [
+     1171.0,
+     344.0,
+     1260.0,
+     369.0
+    ],
+    "confianza": 0.9997701644897461
+   }
+  ]
+ },
+ {
+  "renglon": 9,
+  "texto": "Exigen el reconocimiento del",
+  "fragmentos": [
+   {
+    "texto": "Exigen el reconocimiento del",
+    "caja": [
+     1170.0,
+     369.0,
+     1523.0,
+     399.0
+    ],
+    "confianza": 0.9990705251693726
+   }
+  ]
+ },
+ {
+  "renglon": 10,
+  "texto": "derecho de propiedad de la",
+  "fragmentos": [
+   {
+    "texto": "derecho de propiedad de la",
+    "caja": [
+     1170.0,
+     395.0,
+     1523.0,
+     425.0
+    ],
+    "confianza": 0.9934636354446411
+   }
+  ]
+ },
+ {
+  "renglon": 11,
+  "texto": "La Asociación de Productores | Asociación de Productores y",
+  "fragmentos": [
+   {
+    "texto": "La Asociación de Productores",
+    "caja": [
+     625.0,
+     430.0,
+     930.0,
+     460.0
+    ],
+    "confianza": 0.999966025352478
+   },
+   {
+    "texto": "Asociación de Productores y",
+    "caja": [
+     1169.0,
+     419.0,
+     1523.0,
+     452.0
+    ],
+    "confianza": 0.968692421913147
+   }
+  ]
+ },
+ {
+  "renglon": 12,
+  "texto": "253 | 30/10/2025 | Bloquo de vía | y | Propietarios | Santa, Cáceres | Propietarios del sector Cunca y",
+  "fragmentos": [
+   {
+    "texto": "253",
+    "caja": [
+     172.0,
+     455.0,
+     217.0,
+     482.0
+    ],
+    "confianza": 0.9999980926513672
+   },
+   {
+    "texto": "30/10/2025",
+    "caja": [
+     271.0,
+     456.0,
+     387.0,
+     481.0
+    ],
+    "confianza": 0.9999961853027344
+   },
+   {
+    "texto": "Bloquo de vía",
+    "caja": [
+     444.0,
+     457.0,
+     585.0,
+     484.0
+    ],
+    "confianza": 0.9836581945419312
+   },
+   {
+    "texto": "y",
+    "caja": [
+     625.0,
+     464.0,
+     644.0,
+     485.0
+    ],
+    "confianza": 0.9999921321868896
+   },
+   {
+    "texto": "Propietarios",
+    "caja": [
+     806.0,
+     458.0,
+     930.0,
+     486.0
+    ],
+    "confianza": 0.9999824166297913
+   },
+   {
+    "texto": "Santa, Cáceres",
+    "caja": [
+     970.0,
+     444.0,
+     1130.0,
+     474.0
+    ],
+    "confianza": 0.9916068315505981
+   },
+   {
+    "texto": "Propietarios del sector Cunca y",
+    "caja": [
+     1169.0,
+     446.0,
+     1523.0,
+     477.0
+    ],
+    "confianza": 0.9998675584793091
+   }
+  ]
+ },
+ {
+  "renglon": 13,
+  "texto": "del sector Cunca y Cochapetí | del Perú, Áncash | Cochapeti",
+  "fragmentos": [
+   {
+    "texto": "del sector Cunca y Cochapetí",
+    "caja": [
+     625.0,
+     482.0,
+     923.0,
+     512.0
+    ],
+    "confianza": 0.9875631332397461
+   },
+   {
+    "texto": "del Perú, Áncash",
+    "caja": [
+     962.0,
+     469.0,
+     1137.0,
+     500.0
+    ],
+    "confianza": 0.9684557914733887
+   },
+   {
+    "texto": "Cochapeti",
+    "caja": [
+     1170.0,
+     472.0,
+     1277.0,
+     500.0
+    ],
+    "confianza": 0.9926997423171997
+   }
+  ]
+ },
+ {
+  "renglon": 14,
+  "texto": "Nota. La medida se inició el 18 de",
+  "fragmentos": [
+   {
+    "texto": "Nota. La medida se inició el 18 de",
+    "caja": [
+     1170.0,
+     498.0,
+     1521.0,
+     523.0
+    ],
+    "confianza": 0.9944376945495605
+   }
+  ]
+ },
+ {
+  "renglon": 15,
+  "texto": "septiembre y se mantiene al cierre",
+  "fragmentos": [
+   {
+    "texto": "septiembre y se mantiene al cierre",
+    "caja": [
+     1170.0,
+     524.0,
+     1520.0,
+     550.0
+    ],
+    "confianza": 0.9987679719924927
+   }
+  ]
+ },
+ {
+  "renglon": 16,
+  "texto": "del reporte",
+  "fragmentos": [
+   {
+    "texto": "del reporte",
+    "caja": [
+     1171.0,
+     550.0,
+     1281.0,
+     575.0
+    ],
+    "confianza": 0.9616623520851135
+   }
+  ]
+ },
+ {
+  "renglon": 17,
+  "texto": "Exigen al Congreso de la República",
+  "fragmentos": [
+   {
+    "texto": "Exigen al Congreso de la República",
+    "caja": [
+     1169.0,
+     575.0,
+     1520.0,
+     603.0
+    ],
+    "confianza": 0.9960571527481079
+   }
+  ]
+ },
+ {
+  "renglon": 18,
+  "texto": "la promulgación del P.L N.º 32242,",
+  "fragmentos": [
+   {
+    "texto": "la promulgación del P.L N.º 32242,",
+    "caja": [
+     1169.0,
+     602.0,
+     1518.0,
+     627.0
+    ],
+    "confianza": 0.9818275570869446
+   }
+  ]
+ },
+ {
+  "renglon": 19,
+  "texto": "Sindicato | Unitario | de | \"Ley que establece la mejora de las",
+  "fragmentos": [
+   {
+    "texto": "Sindicato",
+    "caja": [
+     625.0,
+     623.0,
+     723.0,
+     650.0
+    ],
+    "confianza": 0.9999644756317139
+   },
+   {
+    "texto": "Unitario",
+    "caja": [
+     768.0,
+     625.0,
+     852.0,
+     649.0
+    ],
+    "confianza": 0.9999713897705078
+   },
+   {
+    "texto": "de",
+    "caja": [
+     898.0,
+     625.0,
+     929.0,
+     650.0
+    ],
+    "confianza": 0.9999993443489075
+   },
+   {
+    "texto": "\"Ley que establece la mejora de las",
+    "caja": [
+     1170.0,
+     627.0,
+     1519.0,
+     653.0
+    ],
+    "confianza": 0.9991841912269592
+   }
+  ]
+ },
+ {
+  "renglon": 20,
+  "texto": "254 | 31/10/2025 | Concentración | Trabajadores en la Educación | Trujillo, Trujillo, La | pensiones del sector Educación, el",
+  "fragmentos": [
+   {
+    "texto": "254",
+    "caja": [
+     169.0,
+     659.0,
+     215.0,
+     685.0
+    ],
+    "confianza": 0.9999983906745911
+   },
+   {
+    "texto": "31/10/2025",
+    "caja": [
+     270.0,
+     660.0,
+     386.0,
+     685.0
+    ],
+    "confianza": 0.9999967813491821
+   },
+   {
+    "texto": "Concentración",
+    "caja": [
+     439.0,
+     660.0,
+     588.0,
+     687.0
+    ],
+    "confianza": 0.9999814629554749
+   },
+   {
+    "texto": "Trabajadores en la Educación",
+    "caja": [
+     626.0,
+     651.0,
+     929.0,
+     675.0
+    ],
+    "confianza": 0.9999039769172668
+   },
+   {
+    "texto": "Trujillo, Trujillo, La",
+    "caja": [
+     956.0,
+     649.0,
+     1142.0,
+     678.0
+    ],
+    "confianza": 0.9992795586585999
+   },
+   {
+    "texto": "pensiones del sector Educación, el",
+    "caja": [
+     1170.0,
+     655.0,
+     1519.0,
+     678.0
+    ],
+    "confianza": 0.9996321201324463
+   }
+  ]
+ },
+ {
+  "renglon": 21,
+  "texto": "del | Perú | Libertad | aumento salarial para los docentes",
+  "fragmentos": [
+   {
+    "texto": "del",
+    "caja": [
+     624.0,
+     676.0,
+     661.0,
+     699.0
+    ],
+    "confianza": 0.9999959468841553
+   },
+   {
+    "texto": "Perú",
+    "caja": [
+     875.0,
+     676.0,
+     930.0,
+     702.0
+    ],
+    "confianza": 0.9989669919013977
+   },
+   {
+    "texto": "Libertad",
+    "caja": [
+     1006.0,
+     677.0,
+     1093.0,
+     702.0
+    ],
+    "confianza": 0.9999948143959045
+   },
+   {
+    "texto": "aumento salarial para los docentes",
+    "caja": [
+     1169.0,
+     678.0,
+     1520.0,
+     704.0
+    ],
+    "confianza": 0.9919136166572571
+   }
+  ]
+ },
+ {
+  "renglon": 22,
+  "texto": "(SUTEP) - La Libertad | activos y auxiliares de educación a",
+  "fragmentos": [
+   {
+    "texto": "(SUTEP) - La Libertad",
+    "caja": [
+     625.0,
+     700.0,
+     855.0,
+     727.0
+    ],
+    "confianza": 0.9847954511642456
+   },
+   {
+    "texto": "activos y auxiliares de educación a",
+    "caja": [
+     1168.0,
+     703.0,
+     1521.0,
+     731.0
+    ],
+    "confianza": 0.9999109506607056
+   }
+  ]
+ },
+ {
+  "renglon": 23,
+  "texto": "partir del año fiscal 2026 y el pago",
+  "fragmentos": [
+   {
+    "texto": "partir del año fiscal 2026 y el pago",
+    "caja": [
+     1169.0,
+     728.0,
+     1519.0,
+     755.0
+    ],
+    "confianza": 0.999741792678833
+   }
+  ]
+ },
+ {
+  "renglon": 24,
+  "texto": "de bonos pendientes",
+  "fragmentos": [
+   {
+    "texto": "de bonos pendientes",
+    "caja": [
+     1170.0,
+     755.0,
+     1378.0,
+     776.0
+    ],
+    "confianza": 0.9998817443847656
+   }
+  ]
+ },
+ {
+  "renglon": 25,
+  "texto": "Santa Anita, Lima, | Rechazo a la presencia del",
+  "fragmentos": [
+   {
+    "texto": "Santa Anita, Lima,",
+    "caja": [
+     957.0,
+     778.0,
+     1139.0,
+     805.0
+    ],
+    "confianza": 0.998905599117279
+   },
+   {
+    "texto": "Rechazo a la presencia del",
+    "caja": [
+     1167.0,
+     778.0,
+     1521.0,
+     808.0
+    ],
+    "confianza": 0.9661267995834351
+   }
+  ]
+ },
+ {
+  "renglon": 26,
+  "texto": "255 | 31/10/2025 | Plantón | Vecinos de Santa Anita | Lima | candidato presidencial de la",
+  "fragmentos": [
+   {
+    "texto": "255",
+    "caja": [
+     170.0,
+     799.0,
+     215.0,
+     826.0
+    ],
+    "confianza": 0.9999906420707703
+   },
+   {
+    "texto": "31/10/2025",
+    "caja": [
+     268.0,
+     797.0,
+     386.0,
+     827.0
+    ],
+    "confianza": 0.999996542930603
+   },
+   {
+    "texto": "Plantón",
+    "caja": [
+     473.0,
+     802.0,
+     554.0,
+     827.0
+    ],
+    "confianza": 0.9992399215698242
+   },
+   {
+    "texto": "Vecinos de Santa Anita",
+    "caja": [
+     624.0,
+     803.0,
+     858.0,
+     827.0
+    ],
+    "confianza": 0.999777615070343
+   },
+   {
+    "texto": "Lima",
+    "caja": [
+     1020.0,
+     804.0,
+     1076.0,
+     830.0
+    ],
+    "confianza": 0.9999909400939941
+   },
+   {
+    "texto": "candidato presidencial de la",
+    "caja": [
+     1168.0,
+     804.0,
+     1521.0,
+     833.0
+    ],
+    "confianza": 0.9927025437355042
+   }
+  ]
+ },
+ {
+  "renglon": 27,
+  "texto": "Metropolitana | agrupación \"Renovación Popular\"",
+  "fragmentos": [
+   {
+    "texto": "Metropolitana",
+    "caja": [
+     977.0,
+     828.0,
+     1119.0,
+     858.0
+    ],
+    "confianza": 0.9999581575393677
+   },
+   {
+    "texto": "agrupación \"Renovación Popular\"",
+    "caja": [
+     1170.0,
+     833.0,
+     1503.0,
+     857.0
+    ],
+    "confianza": 0.9990605115890503
+   }
+  ]
+ },
+ {
+  "renglon": 28,
+  "texto": "Familiares de ciudadanos que | San Román, | Exigen condena para conductor del",
+  "fragmentos": [
+   {
+    "texto": "Familiares de ciudadanos que",
+    "caja": [
+     623.0,
+     855.0,
+     927.0,
+     881.0
+    ],
+    "confianza": 0.9822335243225098
+   },
+   {
+    "texto": "San Román,",
+    "caja": [
+     984.0,
+     867.0,
+     1111.0,
+     896.0
+    ],
+    "confianza": 0.999113917350769
+   },
+   {
+    "texto": "Exigen condena para conductor del",
+    "caja": [
+     1169.0,
+     858.0,
+     1519.0,
+     884.0
+    ],
+    "confianza": 0.999872624874115
+   }
+  ]
+ },
+ {
+  "renglon": 29,
+  "texto": "256 | 31/10/2025 | Concentración | fallecieron en accidente de | bus y el cierre de la empresa",
+  "fragmentos": [
+   {
+    "texto": "256",
+    "caja": [
+     170.0,
+     877.0,
+     215.0,
+     904.0
+    ],
+    "confianza": 0.9999988675117493
+   },
+   {
+    "texto": "31/10/2025",
+    "caja": [
+     270.0,
+     878.0,
+     385.0,
+     903.0
+    ],
+    "confianza": 0.9999983906745911
+   },
+   {
+    "texto": "Concentración",
+    "caja": [
+     437.0,
+     877.0,
+     587.0,
+     906.0
+    ],
+    "confianza": 0.9999696016311646
+   },
+   {
+    "texto": "fallecieron en accidente de",
+    "caja": [
+     623.0,
+     881.0,
+     928.0,
+     906.0
+    ],
+    "confianza": 0.9995240569114685
+   },
+   {
+    "texto": "bus y el cierre de la empresa",
+    "caja": [
+     1167.0,
+     883.0,
+     1519.0,
+     912.0
+    ],
+    "confianza": 0.9946708679199219
+   }
+  ]
+ },
+ {
+  "renglon": 30,
+  "texto": "bus Universal en 05/2024 | Juliaca, Puno | Universal",
+  "fragmentos": [
+   {
+    "texto": "bus Universal en 05/2024",
+    "caja": [
+     623.0,
+     906.0,
+     881.0,
+     931.0
+    ],
+    "confianza": 0.9999788403511047
+   },
+   {
+    "texto": "Juliaca, Puno",
+    "caja": [
+     979.0,
+     896.0,
+     1117.0,
+     920.0
+    ],
+    "confianza": 0.9984309077262878
+   },
+   {
+    "texto": "Universal",
+    "caja": [
+     1168.0,
+     908.0,
+     1268.0,
+     935.0
+    ],
+    "confianza": 0.9999915361404419
+   }
+  ]
+ },
+ {
+  "renglon": 31,
+  "texto": "Sindicato | Unificado | de",
+  "fragmentos": [
+   {
+    "texto": "Sindicato",
+    "caja": [
+     623.0,
+     932.0,
+     721.0,
+     956.0
+    ],
+    "confianza": 0.9999764561653137
+   },
+   {
+    "texto": "Unificado",
+    "caja": [
+     759.0,
+     933.0,
+     859.0,
+     957.0
+    ],
+    "confianza": 0.9999659061431885
+   },
+   {
+    "texto": "de",
+    "caja": [
+     898.0,
+     933.0,
+     928.0,
+     958.0
+    ],
+    "confianza": 0.9999994039535522
+   }
+  ]
+ },
+ {
+  "renglon": 32,
+  "texto": "Trabajadores de Petróleo,",
+  "fragmentos": [
+   {
+    "texto": "Trabajadores de Petróleo,",
+    "caja": [
+     623.0,
+     957.0,
+     927.0,
+     984.0
+    ],
+    "confianza": 0.9965221285820007
+   }
+  ]
+ },
+ {
+  "renglon": 33,
+  "texto": "Energía, | Se manifiestan en defensa de la",
+  "fragmentos": [
+   {
+    "texto": "Energía,",
+    "caja": [
+     623.0,
+     983.0,
+     713.0,
+     1011.0
+    ],
+    "confianza": 0.9898608922958374
+   },
+   {
+    "texto": "Se manifiestan en defensa de la",
+    "caja": [
+     1168.0,
+     972.0,
+     1518.0,
+     998.0
+    ],
+    "confianza": 0.9998111128807068
+   }
+  ]
+ },
+ {
+  "renglon": 34,
+  "texto": "257 | 31/10/2025 | Marcha | Derivados y Afines de la región | Pariñas, Talara, | empresa estatal y se oponen a",
+  "fragmentos": [
+   {
+    "texto": "257",
+    "caja": [
+     170.0,
+     1006.0,
+     213.0,
+     1030.0
+    ],
+    "confianza": 0.9999988675117493
+   },
+   {
+    "texto": "31/10/2025",
+    "caja": [
+     268.0,
+     1006.0,
+     385.0,
+     1031.0
+    ],
+    "confianza": 0.9999977946281433
+   },
+   {
+    "texto": "Marcha",
+    "caja": [
+     471.0,
+     1006.0,
+     553.0,
+     1034.0
+    ],
+    "confianza": 0.9999923706054688
+   },
+   {
+    "texto": "Derivados y Afines de la región",
+    "caja": [
+     622.0,
+     1007.0,
+     928.0,
+     1036.0
+    ],
+    "confianza": 0.9938242435455322
+   },
+   {
+    "texto": "Pariñas, Talara,",
+    "caja": [
+     965.0,
+     995.0,
+     1127.0,
+     1024.0
+    ],
+    "confianza": 0.9975879192352295
+   },
+   {
+    "texto": "empresa estatal y se oponen a",
+    "caja": [
+     1168.0,
+     999.0,
+     1519.0,
+     1025.0
+    ],
+    "confianza": 0.9995027184486389
+   }
+  ]
+ },
+ {
+  "renglon": 35,
+  "texto": "Grau | Piura | supuesta | privatización | de",
+  "fragmentos": [
+   {
+    "texto": "Grau",
+    "caja": [
+     622.0,
+     1032.0,
+     679.0,
+     1061.0
+    ],
+    "confianza": 0.9999919533729553
+   },
+   {
+    "texto": "Piura",
+    "caja": [
+     1017.0,
+     1021.0,
+     1078.0,
+     1050.0
+    ],
+    "confianza": 0.9999880790710449
+   },
+   {
+    "texto": "supuesta",
+    "caja": [
+     1168.0,
+     1026.0,
+     1264.0,
+     1050.0
+    ],
+    "confianza": 0.9999386668205261
+   },
+   {
+    "texto": "privatización",
+    "caja": [
+     1312.0,
+     1026.0,
+     1441.0,
+     1050.0
+    ],
+    "confianza": 0.9991669058799744
+   },
+   {
+    "texto": "de",
+    "caja": [
+     1486.0,
+     1026.0,
+     1519.0,
+     1050.0
+    ],
+    "confianza": 0.9999991059303284
+   }
+  ]
+ },
+ {
+  "renglon": 36,
+  "texto": "Sindicato de Construcción | PetroPeru",
+  "fragmentos": [
+   {
+    "texto": "Sindicato de Construcción",
+    "caja": [
+     622.0,
+     1057.0,
+     928.0,
+     1086.0
+    ],
+    "confianza": 0.999859094619751
+   },
+   {
+    "texto": "PetroPeru",
+    "caja": [
+     1167.0,
+     1049.0,
+     1272.0,
+     1074.0
+    ],
+    "confianza": 0.999995768070221
+   }
+  ]
+ },
+ {
+  "renglon": 37,
+  "texto": "Civil de Talara",
+  "fragmentos": [
+   {
+    "texto": "Civil de Talara",
+    "caja": [
+     623.0,
+     1084.0,
+     771.0,
+     1112.0
+    ],
+    "confianza": 0.9998880624771118
+   }
+  ]
+ },
+ {
+  "renglon": 38,
+  "texto": "10.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+  "fragmentos": [
+   {
+    "texto": "10.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+    "caja": [
+     160.0,
+     1164.0,
+     1290.0,
+     1204.0
+    ],
+    "confianza": 0.9989075660705566
+   }
+  ]
+ },
+ {
+  "renglon": 39,
+  "texto": "Durante el mes se registró dos personas fallecidas y 131 heridos.",
+  "fragmentos": [
+   {
+    "texto": "Durante el mes se registró dos personas fallecidas y 131 heridos.",
+    "caja": [
+     217.0,
+     1239.0,
+     1061.0,
+     1277.0
+    ],
+    "confianza": 0.9999358057975769
+   }
+  ]
+ },
+ {
+  "renglon": 40,
+  "texto": "Cuadro N° 21:",
+  "fragmentos": [
+   {
+    "texto": "Cuadro N° 21:",
+    "caja": [
+     736.0,
+     1346.0,
+     914.0,
+     1376.0
+    ],
+    "confianza": 0.9412454962730408
+   }
+  ]
+ },
+ {
+  "renglon": 41,
+  "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, OCTUBRE 2025",
+  "fragmentos": [
+   {
+    "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, OCTUBRE 2025",
+    "caja": [
+     360.0,
+     1378.0,
+     1288.0,
+     1416.0
+    ],
+    "confianza": 0.998031497001648
+   }
+  ]
+ },
+ {
+  "renglon": 42,
+  "texto": "(Número de muertos y heridos)",
+  "fragmentos": [
+   {
+    "texto": "(Número de muertos y heridos)",
+    "caja": [
+     624.0,
+     1420.0,
+     1024.0,
+     1453.0
+    ],
+    "confianza": 0.9999449253082275
+   }
+  ]
+ },
+ {
+  "renglon": 43,
+  "texto": "Muertos | Heridos",
+  "fragmentos": [
+   {
+    "texto": "Muertos",
+    "caja": [
+     866.0,
+     1466.0,
+     979.0,
+     1499.0
+    ],
+    "confianza": 0.9999912977218628
+   },
+   {
+    "texto": "Heridos",
+    "caja": [
+     1284.0,
+     1469.0,
+     1385.0,
+     1498.0
+    ],
+    "confianza": 0.9999912977218628
+   }
+  ]
+ },
+ {
+  "renglon": 44,
+  "texto": "Lugar-Caso | PNP/ | PNP/",
+  "fragmentos": [
+   {
+    "texto": "Lugar-Caso",
+    "caja": [
+     329.0,
+     1500.0,
+     494.0,
+     1536.0
+    ],
+    "confianza": 0.999843955039978
+   },
+   {
+    "texto": "PNP/",
+    "caja": [
+     1028.0,
+     1514.0,
+     1098.0,
+     1547.0
+    ],
+    "confianza": 0.999984622001648
+   },
+   {
+    "texto": "PNP/",
+    "caja": [
+     1433.0,
+     1516.0,
+     1506.0,
+     1549.0
+    ],
+    "confianza": 0.9999890327453613
+   }
+  ]
+ },
+ {
+  "renglon": 45,
+  "texto": "Total | Civiles | Total | Civiles",
+  "fragmentos": [
+   {
+    "texto": "Total",
+    "caja": [
+     747.0,
+     1530.0,
+     821.0,
+     1563.0
+    ],
+    "confianza": 0.9999955296516418
+   },
+   {
+    "texto": "Civiles",
+    "caja": [
+     884.0,
+     1532.0,
+     968.0,
+     1564.0
+    ],
+    "confianza": 0.9999963641166687
+   },
+   {
+    "texto": "Total",
+    "caja": [
+     1157.0,
+     1534.0,
+     1230.0,
+     1564.0
+    ],
+    "confianza": 0.9999939203262329
+   },
+   {
+    "texto": "Civiles",
+    "caja": [
+     1285.0,
+     1533.0,
+     1370.0,
+     1566.0
+    ],
+    "confianza": 0.9999952912330627
+   }
+  ]
+ },
+ {
+  "renglon": 46,
+  "texto": "FFAA | FFAA",
+  "fragmentos": [
+   {
+    "texto": "FFAA",
+    "caja": [
+     1028.0,
+     1552.0,
+     1096.0,
+     1582.0
+    ],
+    "confianza": 0.999992847442627
+   },
+   {
+    "texto": "FFAA",
+    "caja": [
+     1433.0,
+     1554.0,
+     1503.0,
+     1584.0
+    ],
+    "confianza": 0.9999904632568359
+   }
+  ]
+ },
+ {
+  "renglon": 47,
+  "texto": "TOTAL | 2 | 2 | 131 | 36 | 95",
+  "fragmentos": [
+   {
+    "texto": "TOTAL",
+    "caja": [
+     118.0,
+     1587.0,
+     208.0,
+     1615.0
+    ],
+    "confianza": 0.999991238117218
+   },
+   {
+    "texto": "2",
+    "caja": [
+     773.0,
+     1591.0,
+     796.0,
+     1617.0
+    ],
+    "confianza": 0.999995231628418
+   },
+   {
+    "texto": "2",
+    "caja": [
+     914.0,
+     1591.0,
+     935.0,
+     1618.0
+    ],
+    "confianza": 0.9999964237213135
+   },
+   {
+    "texto": "131",
+    "caja": [
+     1170.0,
+     1593.0,
+     1217.0,
+     1621.0
+    ],
+    "confianza": 0.9999902844429016
+   },
+   {
+    "texto": "36",
+    "caja": [
+     1309.0,
+     1593.0,
+     1346.0,
+     1622.0
+    ],
+    "confianza": 0.9999985098838806
+   },
+   {
+    "texto": "95",
+    "caja": [
+     1450.0,
+     1593.0,
+     1486.0,
+     1623.0
+    ],
+    "confianza": 0.9999977946281433
+   }
+  ]
+ },
+ {
+  "renglon": 48,
+  "texto": "CASO: Crisis política (Nacional) | 1 | 1 | 128 | 34 | 94",
+  "fragmentos": [
+   {
+    "texto": "CASO: Crisis política (Nacional)",
+    "caja": [
+     118.0,
+     1624.0,
+     466.0,
+     1655.0
+    ],
+    "confianza": 0.9990120530128479
+   },
+   {
+    "texto": "1",
+    "caja": [
+     773.0,
+     1628.0,
+     795.0,
+     1656.0
+    ],
+    "confianza": 0.9999624490737915
+   },
+   {
+    "texto": "1",
+    "caja": [
+     914.0,
+     1629.0,
+     935.0,
+     1656.0
+    ],
+    "confianza": 0.9999572038650513
+   },
+   {
+    "texto": "128",
+    "caja": [
+     1171.0,
+     1630.0,
+     1217.0,
+     1657.0
+    ],
+    "confianza": 0.9999985694885254
+   },
+   {
+    "texto": "34",
+    "caja": [
+     1312.0,
+     1631.0,
+     1343.0,
+     1657.0
+    ],
+    "confianza": 0.9999979734420776
+   },
+   {
+    "texto": "94",
+    "caja": [
+     1451.0,
+     1632.0,
+     1484.0,
+     1657.0
+    ],
+    "confianza": 0.9999939203262329
+   }
+  ]
+ },
+ {
+  "renglon": 49,
+  "texto": "CASO: Transportistas - seguridad (Lima",
+  "fragmentos": [
+   {
+    "texto": "CASO: Transportistas - seguridad (Lima",
+    "caja": [
+     118.0,
+     1658.0,
+     557.0,
+     1690.0
+    ],
+    "confianza": 0.9976772665977478
+   }
+  ]
+ },
+ {
+  "renglon": 50,
+  "texto": "Metropolitana y Callao) | 1 | 0 | 1",
+  "fragmentos": [
+   {
+    "texto": "Metropolitana y Callao)",
+    "caja": [
+     119.0,
+     1692.0,
+     389.0,
+     1724.0
+    ],
+    "confianza": 0.9932912588119507
+   },
+   {
+    "texto": "1",
+    "caja": [
+     1183.0,
+     1683.0,
+     1204.0,
+     1709.0
+    ],
+    "confianza": 0.9998583793640137
+   },
+   {
+    "texto": "0",
+    "caja": [
+     1316.0,
+     1684.0,
+     1338.0,
+     1709.0
+    ],
+    "confianza": 0.9987058639526367
+   },
+   {
+    "texto": "1",
+    "caja": [
+     1459.0,
+     1686.0,
+     1478.0,
+     1710.0
+    ],
+    "confianza": 0.9999793767929077
+   }
+  ]
+ },
+ {
+  "renglon": 51,
+  "texto": "CASO: Coasa - Limbani (Puno) | 1 | 1 | 2 | 2",
+  "fragmentos": [
+   {
+    "texto": "CASO: Coasa - Limbani (Puno)",
+    "caja": [
+     119.0,
+     1727.0,
+     460.0,
+     1758.0
+    ],
+    "confianza": 0.9793817400932312
+   },
+   {
+    "texto": "1",
+    "caja": [
+     773.0,
+     1732.0,
+     795.0,
+     1760.0
+    ],
+    "confianza": 0.9998171925544739
+   },
+   {
+    "texto": "1",
+    "caja": [
+     914.0,
+     1732.0,
+     934.0,
+     1760.0
+    ],
+    "confianza": 0.9998376369476318
+   },
+   {
+    "texto": "2",
+    "caja": [
+     1183.0,
+     1734.0,
+     1205.0,
+     1760.0
+    ],
+    "confianza": 0.9999980926513672
+   },
+   {
+    "texto": "2",
+    "caja": [
+     1316.0,
+     1735.0,
+     1337.0,
+     1762.0
+    ],
+    "confianza": 0.9999982118606567
+   }
+  ]
+ },
+ {
+  "renglon": 52,
+  "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+  "fragmentos": [
+   {
+    "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+    "caja": [
+     119.0,
+     1761.0,
+     476.0,
+     1786.0
+    ],
+    "confianza": 0.9981076717376709
+   }
+  ]
+ },
+ {
+  "renglon": 53,
+  "texto": "Cuadro N° 22:",
+  "fragmentos": [
+   {
+    "texto": "Cuadro N° 22:",
+    "caja": [
+     735.0,
+     1871.0,
+     910.0,
+     1898.0
+    ],
+    "confianza": 0.9836918711662292
+   }
+  ]
+ },
+ {
+  "renglon": 54,
+  "texto": "PERÚ: HERIDOS EN CONFLICTOS SOCIALES, OCTUBRE 2024-25",
+  "fragmentos": [
+   {
+    "texto": "PERÚ: HERIDOS EN CONFLICTOS SOCIALES, OCTUBRE 2024-25",
+    "caja": [
+     434.0,
+     1902.0,
+     1210.0,
+     1940.0
+    ],
+    "confianza": 0.9937934875488281
+   }
+  ]
+ },
+ {
+  "renglon": 55,
+  "texto": "(Número de casos)",
+  "fragmentos": [
+   {
+    "texto": "(Número de casos)",
+    "caja": [
+     703.0,
+     1945.0,
+     941.0,
+     1977.0
+    ],
+    "confianza": 0.999915599822998
+   }
+  ]
+ },
+ {
+  "renglon": 56,
+  "texto": "2024 | 2025",
+  "fragmentos": [
+   {
+    "texto": "2024",
+    "caja": [
+     341.0,
+     1986.0,
+     410.0,
+     2016.0
+    ],
+    "confianza": 0.9999990463256836
+   },
+   {
+    "texto": "2025",
+    "caja": [
+     916.0,
+     1989.0,
+     983.0,
+     2019.0
+    ],
+    "confianza": 0.9999993443489075
+   }
+  ]
+ },
+ {
+  "renglon": 57,
+  "texto": "Oct | Nov | Dic | Ene | Feb | Mar | Abr | May | Jun | Jul | Ago | Set | Oct",
+  "fragmentos": [
+   {
+    "texto": "Oct",
+    "caja": [
+     264.0,
+     2027.0,
+     318.0,
+     2058.0
+    ],
+    "confianza": 0.9999790191650391
+   },
+   {
+    "texto": "Nov",
+    "caja": [
+     345.0,
+     2025.0,
+     406.0,
+     2059.0
+    ],
+    "confianza": 0.9999380111694336
+   },
+   {
+    "texto": "Dic",
+    "caja": [
+     436.0,
+     2027.0,
+     484.0,
+     2059.0
+    ],
+    "confianza": 0.9999921917915344
+   },
+   {
+    "texto": "Ene",
+    "caja": [
+     520.0,
+     2028.0,
+     575.0,
+     2059.0
+    ],
+    "confianza": 0.9999726414680481
+   },
+   {
+    "texto": "Feb",
+    "caja": [
+     609.0,
+     2028.0,
+     663.0,
+     2059.0
+    ],
+    "confianza": 0.9999975562095642
+   },
+   {
+    "texto": "Mar",
+    "caja": [
+     695.0,
+     2029.0,
+     756.0,
+     2059.0
+    ],
+    "confianza": 0.999988853931427
+   },
+   {
+    "texto": "Abr",
+    "caja": [
+     788.0,
+     2029.0,
+     842.0,
+     2060.0
+    ],
+    "confianza": 0.9999887347221375
+   },
+   {
+    "texto": "May",
+    "caja": [
+     870.0,
+     2027.0,
+     937.0,
+     2065.0
+    ],
+    "confianza": 0.9999836087226868
+   },
+   {
+    "texto": "Jun",
+    "caja": [
+     966.0,
+     2030.0,
+     1018.0,
+     2062.0
+    ],
+    "confianza": 0.9999932646751404
+   },
+   {
+    "texto": "Jul",
+    "caja": [
+     1060.0,
+     2029.0,
+     1104.0,
+     2062.0
+    ],
+    "confianza": 0.9999563097953796
+   },
+   {
+    "texto": "Ago",
+    "caja": [
+     1143.0,
+     2031.0,
+     1203.0,
+     2066.0
+    ],
+    "confianza": 0.9999023079872131
+   },
+   {
+    "texto": "Set",
+    "caja": [
+     1239.0,
+     2033.0,
+     1288.0,
+     2062.0
+    ],
+    "confianza": 0.9999918937683105
+   },
+   {
+    "texto": "Oct",
+    "caja": [
+     1326.0,
+     2032.0,
+     1378.0,
+     2063.0
+    ],
+    "confianza": 0.9999776482582092
+   }
+  ]
+ },
+ {
+  "renglon": 58,
+  "texto": "6 | 6 | 1 | 21 | 14 | 23 | 3 | 131",
+  "fragmentos": [
+   {
+    "texto": "6",
+    "caja": [
+     447.0,
+     2067.0,
+     471.0,
+     2098.0
+    ],
+    "confianza": 0.9999850988388062
+   },
+   {
+    "texto": "6",
+    "caja": [
+     535.0,
+     2067.0,
+     559.0,
+     2098.0
+    ],
+    "confianza": 0.999987006187439
+   },
+   {
+    "texto": "1",
+    "caja": [
+     624.0,
+     2068.0,
+     649.0,
+     2099.0
+    ],
+    "confianza": 0.999936580657959
+   },
+   {
+    "texto": "21",
+    "caja": [
+     795.0,
+     2069.0,
+     833.0,
+     2100.0
+    ],
+    "confianza": 0.9999914765357971
+   },
+   {
+    "texto": "14",
+    "caja": [
+     974.0,
+     2070.0,
+     1012.0,
+     2101.0
+    ],
+    "confianza": 0.999996542930603
+   },
+   {
+    "texto": "23",
+    "caja": [
+     1064.0,
+     2070.0,
+     1101.0,
+     2101.0
+    ],
+    "confianza": 0.9999976754188538
+   },
+   {
+    "texto": "3",
+    "caja": [
+     1161.0,
+     2072.0,
+     1182.0,
+     2101.0
+    ],
+    "confianza": 0.999997615814209
+   },
+   {
+    "texto": "131",
+    "caja": [
+     1324.0,
+     2071.0,
+     1377.0,
+     2101.0
+    ],
+    "confianza": 0.9999938607215881
+   }
+  ]
+ },
+ {
+  "renglon": 59,
+  "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+  "fragmentos": [
+   {
+    "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+    "caja": [
+     253.0,
+     2112.0,
+     621.0,
+     2138.0
+    ],
+    "confianza": 0.9958515167236328
+   }
+  ]
+ },
+ {
+  "renglon": 60,
+  "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO | 115",
+  "fragmentos": [
+   {
+    "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO",
+    "caja": [
+     182.0,
+     2197.0,
+     1454.0,
+     2235.0
+    ],
+    "confianza": 0.9897754192352295
+   },
+   {
+    "texto": "115",
+    "caja": [
+     1455.0,
+     2209.0,
+     1520.0,
+     2238.0
+    ],
+    "confianza": 0.9999931454658508
+   }
+  ]
+ }
+]

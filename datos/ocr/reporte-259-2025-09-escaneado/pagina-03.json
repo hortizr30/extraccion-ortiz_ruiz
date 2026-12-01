@@ -1,0 +1,922 @@
+[
+ {
+  "renglon": 1,
+  "texto": "Reporte Mensual de Conflictos Sociales N.º 259 - Setiembre 2025",
+  "fragmentos": [
+   {
+    "texto": "Reporte Mensual de Conflictos Sociales N.º 259 - Setiembre 2025",
+    "caja": [
+     847.0,
+     105.0,
+     1499.0,
+     137.0
+    ],
+    "confianza": 0.986487090587616
+   }
+  ]
+ },
+ {
+  "renglon": 2,
+  "texto": "V.CONFLICTOS SOCIALES DE ACUERDO A TIPO",
+  "fragmentos": [
+   {
+    "texto": "V.CONFLICTOS SOCIALES DE ACUERDO A TIPO",
+    "caja": [
+     161.0,
+     188.0,
+     984.0,
+     233.0
+    ],
+    "confianza": 0.9951025247573853
+   }
+  ]
+ },
+ {
+  "renglon": 3,
+  "texto": "Los conflictos socioambientales ocuparon el 49.2% (98 casos) del total de conflictos registrados en el",
+  "fragmentos": [
+   {
+    "texto": "Los conflictos socioambientales ocuparon el 49.2% (98 casos) del total de conflictos registrados en el",
+    "caja": [
+     220.0,
+     253.0,
+     1536.0,
+     289.0
+    ],
+    "confianza": 0.9957572221755981
+   }
+  ]
+ },
+ {
+  "renglon": 4,
+  "texto": "mes. Le siguen los conflictos por asuntos de gobierno nacional, con 14.6% (29 casos). A continuación,",
+  "fragmentos": [
+   {
+    "texto": "mes. Le siguen los conflictos por asuntos de gobierno nacional, con 14.6% (29 casos). A continuación,",
+    "caja": [
+     220.0,
+     292.0,
+     1534.0,
+     328.0
+    ],
+    "confianza": 0.9994282722473145
+   }
+  ]
+ },
+ {
+  "renglon": 5,
+  "texto": "el cuadro de distribución de acuerdo a tipo:",
+  "fragmentos": [
+   {
+    "texto": "el cuadro de distribución de acuerdo a tipo:",
+    "caja": [
+     221.0,
+     327.0,
+     780.0,
+     361.0
+    ],
+    "confianza": 0.9999715685844421
+   }
+  ]
+ },
+ {
+  "renglon": 6,
+  "texto": "Cuadro N.° 15:",
+  "fragmentos": [
+   {
+    "texto": "Cuadro N.° 15:",
+    "caja": [
+     737.0,
+     401.0,
+     921.0,
+     429.0
+    ],
+    "confianza": 0.9859220385551453
+   }
+  ]
+ },
+ {
+  "renglon": 7,
+  "texto": "PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, SETIEMBRE 2025",
+  "fragmentos": [
+   {
+    "texto": "PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, SETIEMBRE 2025",
+    "caja": [
+     444.0,
+     432.0,
+     1213.0,
+     469.0
+    ],
+    "confianza": 0.9930869936943054
+   }
+  ]
+ },
+ {
+  "renglon": 8,
+  "texto": "(Número de casos)",
+  "fragmentos": [
+   {
+    "texto": "(Número de casos)",
+    "caja": [
+     706.0,
+     472.0,
+     950.0,
+     508.0
+    ],
+    "confianza": 0.9999613165855408
+   }
+  ]
+ },
+ {
+  "renglon": 9,
+  "texto": "Tipo | N° casos | %",
+  "fragmentos": [
+   {
+    "texto": "Tipo",
+    "caja": [
+     629.0,
+     512.0,
+     696.0,
+     550.0
+    ],
+    "confianza": 0.9999867677688599
+   },
+   {
+    "texto": "N° casos",
+    "caja": [
+     918.0,
+     514.0,
+     1033.0,
+     546.0
+    ],
+    "confianza": 0.9364627003669739
+   },
+   {
+    "texto": "%",
+    "caja": [
+     1126.0,
+     515.0,
+     1158.0,
+     549.0
+    ],
+    "confianza": 0.9437917470932007
+   }
+  ]
+ },
+ {
+  "renglon": 10,
+  "texto": "TOTAL | 199 | 100.0%",
+  "fragmentos": [
+   {
+    "texto": "TOTAL",
+    "caja": [
+     442.0,
+     552.0,
+     535.0,
+     588.0
+    ],
+    "confianza": 0.9999953508377075
+   },
+   {
+    "texto": "199",
+    "caja": [
+     947.0,
+     556.0,
+     1004.0,
+     590.0
+    ],
+    "confianza": 0.9999987483024597
+   },
+   {
+    "texto": "100.0%",
+    "caja": [
+     1092.0,
+     559.0,
+     1190.0,
+     588.0
+    ],
+    "confianza": 0.9999976754188538
+   }
+  ]
+ },
+ {
+  "renglon": 11,
+  "texto": "Socioambiental | 98 | 49.2%",
+  "fragmentos": [
+   {
+    "texto": "Socioambiental",
+    "caja": [
+     446.0,
+     598.0,
+     641.0,
+     626.0
+    ],
+    "confianza": 0.9999924302101135
+   },
+   {
+    "texto": "98",
+    "caja": [
+     954.0,
+     598.0,
+     996.0,
+     631.0
+    ],
+    "confianza": 0.9999963045120239
+   },
+   {
+    "texto": "49.2%",
+    "caja": [
+     1100.0,
+     600.0,
+     1183.0,
+     629.0
+    ],
+    "confianza": 0.9999979138374329
+   }
+  ]
+ },
+ {
+  "renglon": 12,
+  "texto": "Asuntos de gobierno nacional | 29 | 14.6%",
+  "fragmentos": [
+   {
+    "texto": "Asuntos de gobierno nacional",
+    "caja": [
+     444.0,
+     638.0,
+     816.0,
+     671.0
+    ],
+    "confianza": 0.9999287724494934
+   },
+   {
+    "texto": "29",
+    "caja": [
+     954.0,
+     639.0,
+     995.0,
+     672.0
+    ],
+    "confianza": 0.9999983906745911
+   },
+   {
+    "texto": "14.6%",
+    "caja": [
+     1100.0,
+     642.0,
+     1182.0,
+     671.0
+    ],
+    "confianza": 0.9999942779541016
+   }
+  ]
+ },
+ {
+  "renglon": 13,
+  "texto": "Asuntos de gobierno local | 19 | 9.5%",
+  "fragmentos": [
+   {
+    "texto": "Asuntos de gobierno local",
+    "caja": [
+     446.0,
+     682.0,
+     770.0,
+     712.0
+    ],
+    "confianza": 0.9964442253112793
+   },
+   {
+    "texto": "19",
+    "caja": [
+     954.0,
+     681.0,
+     995.0,
+     714.0
+    ],
+    "confianza": 0.999998152256012
+   },
+   {
+    "texto": "9.5%",
+    "caja": [
+     1105.0,
+     682.0,
+     1176.0,
+     715.0
+    ],
+    "confianza": 0.9999929666519165
+   }
+  ]
+ },
+ {
+  "renglon": 14,
+  "texto": "Asuntos de gobierno regional | 18 | 9.0%",
+  "fragmentos": [
+   {
+    "texto": "Asuntos de gobierno regional",
+    "caja": [
+     444.0,
+     721.0,
+     813.0,
+     756.0
+    ],
+    "confianza": 0.9999739527702332
+   },
+   {
+    "texto": "18",
+    "caja": [
+     954.0,
+     723.0,
+     995.0,
+     756.0
+    ],
+    "confianza": 0.9999983310699463
+   },
+   {
+    "texto": "9.0%",
+    "caja": [
+     1106.0,
+     725.0,
+     1175.0,
+     755.0
+    ],
+    "confianza": 0.9999970197677612
+   }
+  ]
+ },
+ {
+  "renglon": 15,
+  "texto": "Comunal | 16 | 8.0%",
+  "fragmentos": [
+   {
+    "texto": "Comunal",
+    "caja": [
+     443.0,
+     762.0,
+     562.0,
+     794.0
+    ],
+    "confianza": 0.9999956488609314
+   },
+   {
+    "texto": "16",
+    "caja": [
+     953.0,
+     764.0,
+     995.0,
+     797.0
+    ],
+    "confianza": 0.9999808073043823
+   },
+   {
+    "texto": "8.0%",
+    "caja": [
+     1106.0,
+     764.0,
+     1175.0,
+     797.0
+    ],
+    "confianza": 0.9999961853027344
+   }
+  ]
+ },
+ {
+  "renglon": 16,
+  "texto": "Otros asuntos | 8 | 4.0%",
+  "fragmentos": [
+   {
+    "texto": "Otros asuntos",
+    "caja": [
+     445.0,
+     806.0,
+     621.0,
+     834.0
+    ],
+    "confianza": 0.9999585747718811
+   },
+   {
+    "texto": "8",
+    "caja": [
+     961.0,
+     806.0,
+     987.0,
+     837.0
+    ],
+    "confianza": 0.9999926090240479
+   },
+   {
+    "texto": "4.0%",
+    "caja": [
+     1105.0,
+     805.0,
+     1175.0,
+     838.0
+    ],
+    "confianza": 0.9999960660934448
+   }
+  ]
+ },
+ {
+  "renglon": 17,
+  "texto": "Demarcación territorial | 7 | 3.5%",
+  "fragmentos": [
+   {
+    "texto": "Demarcación territorial",
+    "caja": [
+     444.0,
+     846.0,
+     737.0,
+     876.0
+    ],
+    "confianza": 0.9999777674674988
+   },
+   {
+    "texto": "7",
+    "caja": [
+     962.0,
+     848.0,
+     987.0,
+     879.0
+    ],
+    "confianza": 0.9999942779541016
+   },
+   {
+    "texto": "3.5%",
+    "caja": [
+     1106.0,
+     848.0,
+     1174.0,
+     878.0
+    ],
+    "confianza": 0.9999936819076538
+   }
+  ]
+ },
+ {
+  "renglon": 18,
+  "texto": "Laboral | 3 | 1.5%",
+  "fragmentos": [
+   {
+    "texto": "Laboral",
+    "caja": [
+     443.0,
+     885.0,
+     543.0,
+     917.0
+    ],
+    "confianza": 0.999997615814209
+   },
+   {
+    "texto": "3",
+    "caja": [
+     963.0,
+     889.0,
+     984.0,
+     919.0
+    ],
+    "confianza": 0.9999991655349731
+   },
+   {
+    "texto": "1.5%",
+    "caja": [
+     1105.0,
+     888.0,
+     1175.0,
+     921.0
+    ],
+    "confianza": 0.999996542930603
+   }
+  ]
+ },
+ {
+  "renglon": 19,
+  "texto": "Cultivo ilegal de coca | 1 | 0.5%",
+  "fragmentos": [
+   {
+    "texto": "Cultivo ilegal de coca",
+    "caja": [
+     444.0,
+     930.0,
+     708.0,
+     961.0
+    ],
+    "confianza": 0.9998362064361572
+   },
+   {
+    "texto": "1",
+    "caja": [
+     963.0,
+     931.0,
+     984.0,
+     961.0
+    ],
+    "confianza": 0.9999700784683228
+   },
+   {
+    "texto": "0.5%",
+    "caja": [
+     1104.0,
+     930.0,
+     1175.0,
+     963.0
+    ],
+    "confianza": 0.9999939203262329
+   }
+  ]
+ },
+ {
+  "renglon": 20,
+  "texto": "Electoral | 0 | 0.0%",
+  "fragmentos": [
+   {
+    "texto": "Electoral",
+    "caja": [
+     442.0,
+     967.0,
+     559.0,
+     1001.0
+    ],
+    "confianza": 0.9999889731407166
+   },
+   {
+    "texto": "0",
+    "caja": [
+     961.0,
+     971.0,
+     987.0,
+     1003.0
+    ],
+    "confianza": 0.9992352724075317
+   },
+   {
+    "texto": "0.0%",
+    "caja": [
+     1104.0,
+     973.0,
+     1174.0,
+     1003.0
+    ],
+    "confianza": 0.9999967813491821
+   }
+  ]
+ },
+ {
+  "renglon": 21,
+  "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+  "fragmentos": [
+   {
+    "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+    "caja": [
+     443.0,
+     1019.0,
+     800.0,
+     1044.0
+    ],
+    "confianza": 0.9996209740638733
+   }
+  ]
+ },
+ {
+  "renglon": 22,
+  "texto": "Gráfico N° 9",
+  "fragmentos": [
+   {
+    "texto": "Gráfico N° 9",
+    "caja": [
+     752.0,
+     1141.0,
+     901.0,
+     1170.0
+    ],
+    "confianza": 0.9698860049247742
+   }
+  ]
+ },
+ {
+  "renglon": 23,
+  "texto": "PERÚ: CONFLICTOS SOCIALES SEGÚN TIPO, SETIEMBRE 2025",
+  "fragmentos": [
+   {
+    "texto": "PERÚ: CONFLICTOS SOCIALES SEGÚN TIPO, SETIEMBRE 2025",
+    "caja": [
+     411.0,
+     1171.0,
+     1238.0,
+     1214.0
+    ],
+    "confianza": 0.9986012578010559
+   }
+  ]
+ },
+ {
+  "renglon": 24,
+  "texto": "(Distribución porcentual)",
+  "fragmentos": [
+   {
+    "texto": "(Distribución porcentual)",
+    "caja": [
+     671.0,
+     1213.0,
+     978.0,
+     1251.0
+    ],
+    "confianza": 0.9999706745147705
+   }
+  ]
+ },
+ {
+  "renglon": 25,
+  "texto": "Asuntos de gobierno nacional | Asuntos de gobierno local",
+  "fragmentos": [
+   {
+    "texto": "Asuntos de gobierno nacional",
+    "caja": [
+     246.0,
+     1299.0,
+     558.0,
+     1326.0
+    ],
+    "confianza": 0.9994762539863586
+   },
+   {
+    "texto": "Asuntos de gobierno local",
+    "caja": [
+     943.0,
+     1290.0,
+     1215.0,
+     1317.0
+    ],
+    "confianza": 0.9807976484298706
+   }
+  ]
+ },
+ {
+  "renglon": 26,
+  "texto": "14.6% | 9.5%",
+  "fragmentos": [
+   {
+    "texto": "14.6%",
+    "caja": [
+     366.0,
+     1330.0,
+     436.0,
+     1356.0
+    ],
+    "confianza": 0.9999910593032837
+   },
+   {
+    "texto": "9.5%",
+    "caja": [
+     1050.0,
+     1320.0,
+     1108.0,
+     1346.0
+    ],
+    "confianza": 0.9999876618385315
+   }
+  ]
+ },
+ {
+  "renglon": 27,
+  "texto": "Asuntos de gobierno regional",
+  "fragmentos": [
+   {
+    "texto": "Asuntos de gobierno regional",
+    "caja": [
+     954.0,
+     1383.0,
+     1264.0,
+     1412.0
+    ],
+    "confianza": 0.9998732209205627
+   }
+  ]
+ },
+ {
+  "renglon": 28,
+  "texto": "9.0%",
+  "fragmentos": [
+   {
+    "texto": "9.0%",
+    "caja": [
+     1080.0,
+     1414.0,
+     1139.0,
+     1440.0
+    ],
+    "confianza": 0.9999921321868896
+   }
+  ]
+ },
+ {
+  "renglon": 29,
+  "texto": "Comunal",
+  "fragmentos": [
+   {
+    "texto": "Comunal",
+    "caja": [
+     1090.0,
+     1468.0,
+     1190.0,
+     1496.0
+    ],
+    "confianza": 0.9999948740005493
+   }
+  ]
+ },
+ {
+  "renglon": 30,
+  "texto": "8.0%",
+  "fragmentos": [
+   {
+    "texto": "8.0%",
+    "caja": [
+     1108.0,
+     1496.0,
+     1170.0,
+     1528.0
+    ],
+    "confianza": 0.9999891519546509
+   }
+  ]
+ },
+ {
+  "renglon": 31,
+  "texto": "Demarcación territorial",
+  "fragmentos": [
+   {
+    "texto": "Demarcación territorial",
+    "caja": [
+     1033.0,
+     1554.0,
+     1277.0,
+     1578.0
+    ],
+    "confianza": 0.9933250546455383
+   }
+  ]
+ },
+ {
+  "renglon": 32,
+  "texto": "4.0%",
+  "fragmentos": [
+   {
+    "texto": "4.0%",
+    "caja": [
+     1126.0,
+     1584.0,
+     1184.0,
+     1610.0
+    ],
+    "confianza": 0.9999855756759644
+   }
+  ]
+ },
+ {
+  "renglon": 33,
+  "texto": "Socioambiental",
+  "fragmentos": [
+   {
+    "texto": "Socioambiental",
+    "caja": [
+     438.0,
+     1613.0,
+     604.0,
+     1640.0
+    ],
+    "confianza": 0.9999718070030212
+   }
+  ]
+ },
+ {
+  "renglon": 34,
+  "texto": "49.2% | Demarcación territorial",
+  "fragmentos": [
+   {
+    "texto": "49.2%",
+    "caja": [
+     485.0,
+     1644.0,
+     558.0,
+     1673.0
+    ],
+    "confianza": 0.9999947547912598
+   },
+   {
+    "texto": "Demarcación territorial",
+    "caja": [
+     1089.0,
+     1641.0,
+     1338.0,
+     1670.0
+    ],
+    "confianza": 0.9999755620956421
+   }
+  ]
+ },
+ {
+  "renglon": 35,
+  "texto": "3.5%",
+  "fragmentos": [
+   {
+    "texto": "3.5%",
+    "caja": [
+     1184.0,
+     1674.0,
+     1242.0,
+     1700.0
+    ],
+    "confianza": 0.9999887347221375
+   }
+  ]
+ },
+ {
+  "renglon": 36,
+  "texto": "Laboral",
+  "fragmentos": [
+   {
+    "texto": "Laboral",
+    "caja": [
+     1109.0,
+     1744.0,
+     1195.0,
+     1772.0
+    ],
+    "confianza": 0.9999948740005493
+   }
+  ]
+ },
+ {
+  "renglon": 37,
+  "texto": "Cultivo ilegal de coca | 1.5%",
+  "fragmentos": [
+   {
+    "texto": "Cultivo ilegal de coca",
+    "caja": [
+     736.0,
+     1768.0,
+     955.0,
+     1795.0
+    ],
+    "confianza": 0.999961793422699
+   },
+   {
+    "texto": "1.5%",
+    "caja": [
+     1119.0,
+     1774.0,
+     1182.0,
+     1803.0
+    ],
+    "confianza": 0.9999850988388062
+   }
+  ]
+ },
+ {
+  "renglon": 38,
+  "texto": "0.5%",
+  "fragmentos": [
+   {
+    "texto": "0.5%",
+    "caja": [
+     815.0,
+     1800.0,
+     874.0,
+     1826.0
+    ],
+    "confianza": 0.9999893307685852
+   }
+  ]
+ },
+ {
+  "renglon": 39,
+  "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+  "fragmentos": [
+   {
+    "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+    "caja": [
+     234.0,
+     1861.0,
+     588.0,
+     1884.0
+    ],
+    "confianza": 0.9973715543746948
+   }
+  ]
+ },
+ {
+  "renglon": 40,
+  "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 29",
+  "fragmentos": [
+   {
+    "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 29",
+    "caja": [
+     180.0,
+     2193.0,
+     1508.0,
+     2240.0
+    ],
+    "confianza": 0.9927812814712524
+   }
+  ]
+ }
+]

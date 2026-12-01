@@ -1,0 +1,1936 @@
+[
+ {
+  "renglon": 1,
+  "texto": "Reporte Mensual de Conflictos Sociales N.º 264 – Febrero 2026",
+  "fragmentos": [
+   {
+    "texto": "Reporte Mensual de Conflictos Sociales N.º 264 – Febrero 2026",
+    "caja": [
+     881.0,
+     122.0,
+     1498.0,
+     157.0
+    ],
+    "confianza": 0.9772211313247681
+   }
+  ]
+ },
+ {
+  "renglon": 2,
+  "texto": "N° | Fecha | Medida | Actores | Lugar | Demanda",
+  "fragmentos": [
+   {
+    "texto": "N°",
+    "caja": [
+     200.0,
+     188.0,
+     229.0,
+     215.0
+    ],
+    "confianza": 0.8353024125099182
+   },
+   {
+    "texto": "Fecha",
+    "caja": [
+     314.0,
+     190.0,
+     382.0,
+     219.0
+    ],
+    "confianza": 0.9999958872795105
+   },
+   {
+    "texto": "Medida",
+    "caja": [
+     491.0,
+     190.0,
+     569.0,
+     222.0
+    ],
+    "confianza": 0.9999898076057434
+   },
+   {
+    "texto": "Actores",
+    "caja": [
+     721.0,
+     195.0,
+     805.0,
+     227.0
+    ],
+    "confianza": 0.9999832510948181
+   },
+   {
+    "texto": "Lugar",
+    "caja": [
+     961.0,
+     199.0,
+     1028.0,
+     232.0
+    ],
+    "confianza": 0.9999717473983765
+   },
+   {
+    "texto": "Demanda",
+    "caja": [
+     1264.0,
+     205.0,
+     1361.0,
+     233.0
+    ],
+    "confianza": 0.999995231628418
+   }
+  ]
+ },
+ {
+  "renglon": 3,
+  "texto": "Nacional de Agua para revertir este",
+  "fragmentos": [
+   {
+    "texto": "Nacional de Agua para revertir este",
+    "caja": [
+     1102.0,
+     230.0,
+     1522.0,
+     269.0
+    ],
+    "confianza": 0.9997125864028931
+   }
+  ]
+ },
+ {
+  "renglon": 4,
+  "texto": "mandato",
+  "fragmentos": [
+   {
+    "texto": "mandato",
+    "caja": [
+     1101.0,
+     260.0,
+     1204.0,
+     291.0
+    ],
+    "confianza": 0.9999907612800598
+   }
+  ]
+ },
+ {
+  "renglon": 5,
+  "texto": "Bloqueo de",
+  "fragmentos": [
+   {
+    "texto": "Bloqueo de",
+    "caja": [
+     463.0,
+     278.0,
+     595.0,
+     313.0
+    ],
+    "confianza": 0.9998835325241089
+   }
+  ]
+ },
+ {
+  "renglon": 6,
+  "texto": "153 | 27/02/2026 | (carreteras o | vías | Vecinos de Lima | Ate, Lima | Exigen al Ejecutivo medidas frente a",
+  "fragmentos": [
+   {
+    "texto": "153",
+    "caja": [
+     190.0,
+     332.0,
+     237.0,
+     360.0
+    ],
+    "confianza": 0.9999990463256836
+   },
+   {
+    "texto": "27/02/2026",
+    "caja": [
+     280.0,
+     332.0,
+     410.0,
+     363.0
+    ],
+    "confianza": 0.9999946355819702
+   },
+   {
+    "texto": "(carreteras o",
+    "caja": [
+     456.0,
+     337.0,
+     601.0,
+     368.0
+    ],
+    "confianza": 0.9990062713623047
+   },
+   {
+    "texto": "vías",
+    "caja": [
+     501.0,
+     308.0,
+     557.0,
+     338.0
+    ],
+    "confianza": 0.9897593259811401
+   },
+   {
+    "texto": "Vecinos de Lima",
+    "caja": [
+     638.0,
+     338.0,
+     824.0,
+     370.0
+    ],
+    "confianza": 0.9998644590377808
+   },
+   {
+    "texto": "Ate, Lima",
+    "caja": [
+     938.0,
+     328.0,
+     1048.0,
+     361.0
+    ],
+    "confianza": 0.998180627822876
+   },
+   {
+    "texto": "Exigen al Ejecutivo medidas frente a",
+    "caja": [
+     1101.0,
+     317.0,
+     1521.0,
+     354.0
+    ],
+    "confianza": 0.9952264428138733
+   }
+  ]
+ },
+ {
+  "renglon": 7,
+  "texto": "vías de | Metropolitana | frencuentes accidentes en la Av.",
+  "fragmentos": [
+   {
+    "texto": "vías de",
+    "caja": [
+     483.0,
+     363.0,
+     572.0,
+     395.0
+    ],
+    "confianza": 0.9993287324905396
+   },
+   {
+    "texto": "Metropolitana",
+    "caja": [
+     913.0,
+     355.0,
+     1071.0,
+     391.0
+    ],
+    "confianza": 0.9999869465827942
+   },
+   {
+    "texto": "frencuentes accidentes en la Av.",
+    "caja": [
+     1100.0,
+     346.0,
+     1518.0,
+     381.0
+    ],
+    "confianza": 0.9998849630355835
+   }
+  ]
+ },
+ {
+  "renglon": 8,
+  "texto": "Ramiro Prialé",
+  "fragmentos": [
+   {
+    "texto": "Ramiro Prialé",
+    "caja": [
+     1099.0,
+     373.0,
+     1254.0,
+     405.0
+    ],
+    "confianza": 0.9951626658439636
+   }
+  ]
+ },
+ {
+  "renglon": 9,
+  "texto": "acceso)",
+  "fragmentos": [
+   {
+    "texto": "acceso)",
+    "caja": [
+     480.0,
+     392.0,
+     575.0,
+     425.0
+    ],
+    "confianza": 0.9998121857643127
+   }
+  ]
+ },
+ {
+  "renglon": 10,
+  "texto": "154 | 27/02/2026 | (concentracion | Plantones | Personal de Salud del | Callao, Callao, | Exigen directores administrativos",
+  "fragmentos": [
+   {
+    "texto": "154",
+    "caja": [
+     188.0,
+     445.0,
+     235.0,
+     473.0
+    ],
+    "confianza": 0.9999990463256836
+   },
+   {
+    "texto": "27/02/2026",
+    "caja": [
+     278.0,
+     444.0,
+     408.0,
+     476.0
+    ],
+    "confianza": 0.9999951124191284
+   },
+   {
+    "texto": "(concentracion",
+    "caja": [
+     443.0,
+     448.0,
+     611.0,
+     483.0
+    ],
+    "confianza": 0.9993606209754944
+   },
+   {
+    "texto": "Plantones",
+    "caja": [
+     470.0,
+     423.0,
+     584.0,
+     451.0
+    ],
+    "confianza": 0.9999915361404419
+   },
+   {
+    "texto": "Personal de Salud del",
+    "caja": [
+     636.0,
+     423.0,
+     884.0,
+     455.0
+    ],
+    "confianza": 0.9998038411140442
+   },
+   {
+    "texto": "Callao, Callao,",
+    "caja": [
+     909.0,
+     441.0,
+     1072.0,
+     473.0
+    ],
+    "confianza": 0.9879661202430725
+   },
+   {
+    "texto": "Exigen directores administrativos",
+    "caja": [
+     1099.0,
+     431.0,
+     1518.0,
+     466.0
+    ],
+    "confianza": 0.9730094075202942
+   }
+  ]
+ },
+ {
+  "renglon": 11,
+  "texto": "Hospital | Daniel | Callao | transparencia en el manejo de",
+  "fragmentos": [
+   {
+    "texto": "Hospital",
+    "caja": [
+     636.0,
+     454.0,
+     733.0,
+     483.0
+    ],
+    "confianza": 0.9999940395355225
+   },
+   {
+    "texto": "Daniel",
+    "caja": [
+     807.0,
+     456.0,
+     885.0,
+     484.0
+    ],
+    "confianza": 0.9999914169311523
+   },
+   {
+    "texto": "Callao",
+    "caja": [
+     951.0,
+     469.0,
+     1030.0,
+     502.0
+    ],
+    "confianza": 0.999920129776001
+   },
+   {
+    "texto": "transparencia en el manejo de",
+    "caja": [
+     1097.0,
+     459.0,
+     1518.0,
+     496.0
+    ],
+    "confianza": 0.987565279006958
+   }
+  ]
+ },
+ {
+  "renglon": 12,
+  "texto": "es o mítines) | Alcides Carrión | recursos económicos",
+  "fragmentos": [
+   {
+    "texto": "es o mítines)",
+    "caja": [
+     451.0,
+     479.0,
+     600.0,
+     510.0
+    ],
+    "confianza": 0.9961993098258972
+   },
+   {
+    "texto": "Alcides Carrión",
+    "caja": [
+     636.0,
+     482.0,
+     808.0,
+     512.0
+    ],
+    "confianza": 0.9999669194221497
+   },
+   {
+    "texto": "recursos económicos",
+    "caja": [
+     1097.0,
+     490.0,
+     1335.0,
+     520.0
+    ],
+    "confianza": 0.9770025014877319
+   }
+  ]
+ },
+ {
+  "renglon": 13,
+  "texto": "Federación | de",
+  "fragmentos": [
+   {
+    "texto": "Federación",
+    "caja": [
+     634.0,
+     511.0,
+     766.0,
+     541.0
+    ],
+    "confianza": 0.9999797940254211
+   },
+   {
+    "texto": "de",
+    "caja": [
+     848.0,
+     513.0,
+     883.0,
+     544.0
+    ],
+    "confianza": 0.9999986886978149
+   }
+  ]
+ },
+ {
+  "renglon": 14,
+  "texto": "Estudiantes de la",
+  "fragmentos": [
+   {
+    "texto": "Estudiantes de la",
+    "caja": [
+     634.0,
+     538.0,
+     883.0,
+     572.0
+    ],
+    "confianza": 0.9980988502502441
+   }
+  ]
+ },
+ {
+  "renglon": 15,
+  "texto": "Universidad Nacional",
+  "fragmentos": [
+   {
+    "texto": "Universidad Nacional",
+    "caja": [
+     635.0,
+     567.0,
+     882.0,
+     598.0
+    ],
+    "confianza": 0.999904453754425
+   }
+  ]
+ },
+ {
+  "renglon": 16,
+  "texto": "Plantones | Autónoma del Alto | Yurimaguas, | Exigen el cambio de autoridades que",
+  "fragmentos": [
+   {
+    "texto": "Plantones",
+    "caja": [
+     466.0,
+     591.0,
+     582.0,
+     622.0
+    ],
+    "confianza": 0.9999774098396301
+   },
+   {
+    "texto": "Autónoma del Alto",
+    "caja": [
+     634.0,
+     595.0,
+     881.0,
+     626.0
+    ],
+    "confianza": 0.9998392462730408
+   },
+   {
+    "texto": "Yurimaguas,",
+    "caja": [
+     917.0,
+     584.0,
+     1059.0,
+     618.0
+    ],
+    "confianza": 0.9999794363975525
+   },
+   {
+    "texto": "Exigen el cambio de autoridades que",
+    "caja": [
+     1096.0,
+     588.0,
+     1516.0,
+     624.0
+    ],
+    "confianza": 0.9998876452445984
+   }
+  ]
+ },
+ {
+  "renglon": 17,
+  "texto": "155 | 27/02/2026 | (concentracion | Amazonas y Sindicato | Alto | dirigen la comisión organizadora",
+  "fragmentos": [
+   {
+    "texto": "155",
+    "caja": [
+     186.0,
+     616.0,
+     234.0,
+     644.0
+    ],
+    "confianza": 0.9999988675117493
+   },
+   {
+    "texto": "27/02/2026",
+    "caja": [
+     276.0,
+     616.0,
+     405.0,
+     646.0
+    ],
+    "confianza": 0.9999958276748657
+   },
+   {
+    "texto": "(concentracion",
+    "caja": [
+     441.0,
+     619.0,
+     610.0,
+     653.0
+    ],
+    "confianza": 0.999789297580719
+   },
+   {
+    "texto": "Amazonas y Sindicato",
+    "caja": [
+     634.0,
+     623.0,
+     880.0,
+     655.0
+    ],
+    "confianza": 0.9999332427978516
+   },
+   {
+    "texto": "Alto",
+    "caja": [
+     961.0,
+     610.0,
+     1015.0,
+     644.0
+    ],
+    "confianza": 0.9997916221618652
+   },
+   {
+    "texto": "dirigen la comisión organizadora",
+    "caja": [
+     1096.0,
+     617.0,
+     1516.0,
+     652.0
+    ],
+    "confianza": 0.9976551532745361
+   }
+  ]
+ },
+ {
+  "renglon": 18,
+  "texto": "es o mítines) | de Docentes de la | Amazonas, | Nota: La medida se mantiene hasta",
+  "fragmentos": [
+   {
+    "texto": "es o mítines)",
+    "caja": [
+     449.0,
+     649.0,
+     596.0,
+     680.0
+    ],
+    "confianza": 0.9651339054107666
+   },
+   {
+    "texto": "de Docentes de la",
+    "caja": [
+     633.0,
+     651.0,
+     880.0,
+     683.0
+    ],
+    "confianza": 0.9985048770904541
+   },
+   {
+    "texto": "Amazonas,",
+    "caja": [
+     923.0,
+     642.0,
+     1051.0,
+     672.0
+    ],
+    "confianza": 0.9999277591705322
+   },
+   {
+    "texto": "Nota: La medida se mantiene hasta",
+    "caja": [
+     1095.0,
+     644.0,
+     1515.0,
+     678.0
+    ],
+    "confianza": 0.9997907876968384
+   }
+  ]
+ },
+ {
+  "renglon": 19,
+  "texto": "Universidad Nacional | Loreto | el cierre de este reporte",
+  "fragmentos": [
+   {
+    "texto": "Universidad Nacional",
+    "caja": [
+     634.0,
+     679.0,
+     880.0,
+     710.0
+    ],
+    "confianza": 0.9999598264694214
+   },
+   {
+    "texto": "Loreto",
+    "caja": [
+     947.0,
+     669.0,
+     1027.0,
+     700.0
+    ],
+    "confianza": 0.9999871253967285
+   },
+   {
+    "texto": "el cierre de este reporte",
+    "caja": [
+     1095.0,
+     673.0,
+     1377.0,
+     705.0
+    ],
+    "confianza": 0.9999693036079407
+   }
+  ]
+ },
+ {
+  "renglon": 20,
+  "texto": "Autónoma del Alto",
+  "fragmentos": [
+   {
+    "texto": "Autónoma del Alto",
+    "caja": [
+     632.0,
+     707.0,
+     879.0,
+     740.0
+    ],
+    "confianza": 0.9999366998672485
+   }
+  ]
+ },
+ {
+  "renglon": 21,
+  "texto": "Amazonas",
+  "fragmentos": [
+   {
+    "texto": "Amazonas",
+    "caja": [
+     631.0,
+     736.0,
+     755.0,
+     766.0
+    ],
+    "confianza": 0.9999532699584961
+   }
+  ]
+ },
+ {
+  "renglon": 22,
+  "texto": "Plantones | Moradores | de | la | Nuevo",
+  "fragmentos": [
+   {
+    "texto": "Plantones",
+    "caja": [
+     463.0,
+     776.0,
+     580.0,
+     806.0
+    ],
+    "confianza": 0.9999798536300659
+   },
+   {
+    "texto": "Moradores",
+    "caja": [
+     630.0,
+     765.0,
+     756.0,
+     795.0
+    ],
+    "confianza": 0.9999934434890747
+   },
+   {
+    "texto": "de",
+    "caja": [
+     786.0,
+     768.0,
+     823.0,
+     796.0
+    ],
+    "confianza": 0.999996542930603
+   },
+   {
+    "texto": "la",
+    "caja": [
+     827.0,
+     768.0,
+     880.0,
+     798.0
+    ],
+    "confianza": 0.999172031879425
+   },
+   {
+    "texto": "Nuevo",
+    "caja": [
+     946.0,
+     784.0,
+     1025.0,
+     813.0
+    ],
+    "confianza": 0.9999849200248718
+   }
+  ]
+ },
+ {
+  "renglon": 23,
+  "texto": "156 | 28/02/2026 | (concentracion | urbanización | Las | Chimbote, | Rechazan la instalacion de una antena",
+  "fragmentos": [
+   {
+    "texto": "156",
+    "caja": [
+     181.0,
+     799.0,
+     230.0,
+     829.0
+    ],
+    "confianza": 0.9999980926513672
+   },
+   {
+    "texto": "28/02/2026",
+    "caja": [
+     273.0,
+     801.0,
+     402.0,
+     831.0
+    ],
+    "confianza": 0.9999980926513672
+   },
+   {
+    "texto": "(concentracion",
+    "caja": [
+     438.0,
+     805.0,
+     604.0,
+     835.0
+    ],
+    "confianza": 0.9997724890708923
+   },
+   {
+    "texto": "urbanización",
+    "caja": [
+     630.0,
+     793.0,
+     775.0,
+     823.0
+    ],
+    "confianza": 0.9999861717224121
+   },
+   {
+    "texto": "Las",
+    "caja": [
+     830.0,
+     796.0,
+     879.0,
+     827.0
+    ],
+    "confianza": 0.9999933838844299
+   },
+   {
+    "texto": "Chimbote,",
+    "caja": [
+     926.0,
+     811.0,
+     1043.0,
+     842.0
+    ],
+    "confianza": 0.9999663829803467
+   },
+   {
+    "texto": "Rechazan la instalacion de una antena",
+    "caja": [
+     1093.0,
+     801.0,
+     1512.0,
+     834.0
+    ],
+    "confianza": 0.999631941318512
+   }
+  ]
+ },
+ {
+  "renglon": 24,
+  "texto": "es o mítines) | Praderas | de | los | Santa, Áncash | de telefonía",
+  "fragmentos": [
+   {
+    "texto": "es o mítines)",
+    "caja": [
+     447.0,
+     834.0,
+     593.0,
+     864.0
+    ],
+    "confianza": 0.9940932393074036
+   },
+   {
+    "texto": "Praderas",
+    "caja": [
+     629.0,
+     821.0,
+     737.0,
+     851.0
+    ],
+    "confianza": 0.9999959468841553
+   },
+   {
+    "texto": "de",
+    "caja": [
+     771.0,
+     825.0,
+     805.0,
+     851.0
+    ],
+    "confianza": 0.9999994039535522
+   },
+   {
+    "texto": "los",
+    "caja": [
+     837.0,
+     825.0,
+     878.0,
+     853.0
+    ],
+    "confianza": 0.9992406964302063
+   },
+   {
+    "texto": "Santa, Áncash",
+    "caja": [
+     901.0,
+     836.0,
+     1069.0,
+     871.0
+    ],
+    "confianza": 0.998549222946167
+   },
+   {
+    "texto": "de telefonía",
+    "caja": [
+     1092.0,
+     828.0,
+     1228.0,
+     859.0
+    ],
+    "confianza": 0.9991554617881775
+   }
+  ]
+ },
+ {
+  "renglon": 25,
+  "texto": "Portales",
+  "fragmentos": [
+   {
+    "texto": "Portales",
+    "caja": [
+     629.0,
+     848.0,
+     727.0,
+     879.0
+    ],
+    "confianza": 0.9999953508377075
+   }
+  ]
+ },
+ {
+  "renglon": 26,
+  "texto": "157 | 28/02/2026 | (concentracion | Plantones | Animalistas | de | Carmen Alto, | Exigen a Policía Nacional llevar a cabo",
+  "fragmentos": [
+   {
+    "texto": "157",
+    "caja": [
+     180.0,
+     900.0,
+     230.0,
+     929.0
+    ],
+    "confianza": 0.9999987483024597
+   },
+   {
+    "texto": "28/02/2026",
+    "caja": [
+     271.0,
+     899.0,
+     401.0,
+     930.0
+    ],
+    "confianza": 0.9999984502792358
+   },
+   {
+    "texto": "(concentracion",
+    "caja": [
+     437.0,
+     904.0,
+     603.0,
+     934.0
+    ],
+    "confianza": 0.9997371435165405
+   },
+   {
+    "texto": "Plantones",
+    "caja": [
+     462.0,
+     875.0,
+     578.0,
+     906.0
+    ],
+    "confianza": 0.9999869465827942
+   },
+   {
+    "texto": "Animalistas",
+    "caja": [
+     629.0,
+     892.0,
+     761.0,
+     922.0
+    ],
+    "confianza": 0.9999961256980896
+   },
+   {
+    "texto": "de",
+    "caja": [
+     841.0,
+     896.0,
+     877.0,
+     925.0
+    ],
+    "confianza": 0.9999991655349731
+   },
+   {
+    "texto": "Carmen Alto,",
+    "caja": [
+     909.0,
+     883.0,
+     1057.0,
+     913.0
+    ],
+    "confianza": 0.9996492266654968
+   },
+   {
+    "texto": "Exigen a Policía Nacional llevar a cabo",
+    "caja": [
+     1092.0,
+     886.0,
+     1510.0,
+     920.0
+    ],
+    "confianza": 0.9991813898086548
+   }
+  ]
+ },
+ {
+  "renglon": 27,
+  "texto": "es o mítines) | Ayacucho | Huamanga, | diligencias para detención de persona",
+  "fragmentos": [
+   {
+    "texto": "es o mítines)",
+    "caja": [
+     445.0,
+     932.0,
+     592.0,
+     963.0
+    ],
+    "confianza": 0.9918701648712158
+   },
+   {
+    "texto": "Ayacucho",
+    "caja": [
+     627.0,
+     919.0,
+     744.0,
+     955.0
+    ],
+    "confianza": 0.9999852180480957
+   },
+   {
+    "texto": "Huamanga,",
+    "caja": [
+     916.0,
+     912.0,
+     1050.0,
+     942.0
+    ],
+    "confianza": 0.9999665021896362
+   },
+   {
+    "texto": "diligencias para detención de persona",
+    "caja": [
+     1092.0,
+     914.0,
+     1510.0,
+     950.0
+    ],
+    "confianza": 0.9999841451644897
+   }
+  ]
+ },
+ {
+  "renglon": 28,
+  "texto": "Ayacucho | que asesinó a un can",
+  "fragmentos": [
+   {
+    "texto": "Ayacucho",
+    "caja": [
+     924.0,
+     938.0,
+     1043.0,
+     971.0
+    ],
+    "confianza": 0.9999544024467468
+   },
+   {
+    "texto": "que asesinó a un can",
+    "caja": [
+     1091.0,
+     944.0,
+     1330.0,
+     974.0
+    ],
+    "confianza": 0.9951363801956177
+   }
+  ]
+ },
+ {
+  "renglon": 29,
+  "texto": "Plantones | Pobladores | y | Exigen a Provías Nacional la la",
+  "fragmentos": [
+   {
+    "texto": "Plantones",
+    "caja": [
+     460.0,
+     974.0,
+     577.0,
+     1004.0
+    ],
+    "confianza": 0.99998539686203
+   },
+   {
+    "texto": "Pobladores",
+    "caja": [
+     627.0,
+     977.0,
+     759.0,
+     1007.0
+    ],
+    "confianza": 0.9999920725822449
+   },
+   {
+    "texto": "y",
+    "caja": [
+     852.0,
+     985.0,
+     877.0,
+     1014.0
+    ],
+    "confianza": 0.9999972581863403
+   },
+   {
+    "texto": "Exigen a Provías Nacional la la",
+    "caja": [
+     1091.0,
+     971.0,
+     1511.0,
+     1006.0
+    ],
+    "confianza": 0.9928332567214966
+   }
+  ]
+ },
+ {
+  "renglon": 30,
+  "texto": "158 | 28/02/2026 | (concentracion | empresarios | de | Máncora, | reanudación y culminación del",
+  "fragmentos": [
+   {
+    "texto": "158",
+    "caja": [
+     180.0,
+     1000.0,
+     227.0,
+     1028.0
+    ],
+    "confianza": 0.9999991059303284
+   },
+   {
+    "texto": "28/02/2026",
+    "caja": [
+     269.0,
+     1000.0,
+     400.0,
+     1030.0
+    ],
+    "confianza": 0.9999979138374329
+   },
+   {
+    "texto": "(concentracion",
+    "caja": [
+     435.0,
+     1004.0,
+     602.0,
+     1035.0
+    ],
+    "confianza": 0.9997290372848511
+   },
+   {
+    "texto": "empresarios",
+    "caja": [
+     627.0,
+     1008.0,
+     768.0,
+     1038.0
+    ],
+    "confianza": 0.9999791979789734
+   },
+   {
+    "texto": "de",
+    "caja": [
+     840.0,
+     1010.0,
+     875.0,
+     1039.0
+    ],
+    "confianza": 0.9999974966049194
+   },
+   {
+    "texto": "Máncora,",
+    "caja": [
+     927.0,
+     996.0,
+     1036.0,
+     1029.0
+    ],
+    "confianza": 0.9996070861816406
+   },
+   {
+    "texto": "reanudación y culminación del",
+    "caja": [
+     1088.0,
+     1000.0,
+     1511.0,
+     1036.0
+    ],
+    "confianza": 0.9885810613632202
+   }
+  ]
+ },
+ {
+  "renglon": 31,
+  "texto": "es o mítines) | Máncora | Talara, Piura | asfaltado de la Panamericana Norte",
+  "fragmentos": [
+   {
+    "texto": "es o mítines)",
+    "caja": [
+     443.0,
+     1031.0,
+     592.0,
+     1066.0
+    ],
+    "confianza": 0.9919596910476685
+   },
+   {
+    "texto": "Máncora",
+    "caja": [
+     626.0,
+     1034.0,
+     729.0,
+     1066.0
+    ],
+    "confianza": 0.999613881111145
+   },
+   {
+    "texto": "Talara, Piura",
+    "caja": [
+     907.0,
+     1025.0,
+     1056.0,
+     1055.0
+    ],
+    "confianza": 0.9997542500495911
+   },
+   {
+    "texto": "asfaltado de la Panamericana Norte",
+    "caja": [
+     1089.0,
+     1029.0,
+     1509.0,
+     1062.0
+    ],
+    "confianza": 0.9995623230934143
+   }
+  ]
+ },
+ {
+  "renglon": 32,
+  "texto": "hacia Tumbes",
+  "fragmentos": [
+   {
+    "texto": "hacia Tumbes",
+    "caja": [
+     1089.0,
+     1057.0,
+     1250.0,
+     1087.0
+    ],
+    "confianza": 0.9995474219322205
+   }
+  ]
+ },
+ {
+  "renglon": 33,
+  "texto": "9.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+  "fragmentos": [
+   {
+    "texto": "9.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+    "caja": [
+     168.0,
+     1171.0,
+     1262.0,
+     1222.0
+    ],
+    "confianza": 0.9928985238075256
+   }
+  ]
+ },
+ {
+  "renglon": 34,
+  "texto": "Durante el mes no se registró personas fallecidas ni heridas.",
+  "fragmentos": [
+   {
+    "texto": "Durante el mes no se registró personas fallecidas ni heridas.",
+    "caja": [
+     225.0,
+     1243.0,
+     992.0,
+     1286.0
+    ],
+    "confianza": 0.993877649307251
+   }
+  ]
+ },
+ {
+  "renglon": 35,
+  "texto": "Cuadro N° 23:",
+  "fragmentos": [
+   {
+    "texto": "Cuadro N° 23:",
+    "caja": [
+     733.0,
+     1356.0,
+     912.0,
+     1388.0
+    ],
+    "confianza": 0.9961384534835815
+   }
+  ]
+ },
+ {
+  "renglon": 36,
+  "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, FEBRERO 2026",
+  "fragmentos": [
+   {
+    "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, FEBRERO 2026",
+    "caja": [
+     368.0,
+     1385.0,
+     1276.0,
+     1435.0
+    ],
+    "confianza": 0.9993981122970581
+   }
+  ]
+ },
+ {
+  "renglon": 37,
+  "texto": "(Número de muertos y heridos)",
+  "fragmentos": [
+   {
+    "texto": "(Número de muertos y heridos)",
+    "caja": [
+     623.0,
+     1429.0,
+     1019.0,
+     1466.0
+    ],
+    "confianza": 0.9972482323646545
+   }
+  ]
+ },
+ {
+  "renglon": 38,
+  "texto": "Muertos | Heridos",
+  "fragmentos": [
+   {
+    "texto": "Muertos",
+    "caja": [
+     860.0,
+     1476.0,
+     972.0,
+     1509.0
+    ],
+    "confianza": 0.9999855160713196
+   },
+   {
+    "texto": "Heridos",
+    "caja": [
+     1271.0,
+     1481.0,
+     1375.0,
+     1515.0
+    ],
+    "confianza": 0.9999870657920837
+   }
+  ]
+ },
+ {
+  "renglon": 39,
+  "texto": "Lugar-Caso",
+  "fragmentos": [
+   {
+    "texto": "Lugar-Caso",
+    "caja": [
+     332.0,
+     1506.0,
+     494.0,
+     1542.0
+    ],
+    "confianza": 0.9993240237236023
+   }
+  ]
+ },
+ {
+  "renglon": 40,
+  "texto": "Total | Civiles | PNP/ | Total | Civiles | PNP/",
+  "fragmentos": [
+   {
+    "texto": "Total",
+    "caja": [
+     743.0,
+     1539.0,
+     818.0,
+     1574.0
+    ],
+    "confianza": 0.9999936819076538
+   },
+   {
+    "texto": "Civiles",
+    "caja": [
+     875.0,
+     1541.0,
+     961.0,
+     1576.0
+    ],
+    "confianza": 0.9999922513961792
+   },
+   {
+    "texto": "PNP/",
+    "caja": [
+     1017.0,
+     1525.0,
+     1090.0,
+     1562.0
+    ],
+    "confianza": 0.9999605417251587
+   },
+   {
+    "texto": "Total",
+    "caja": [
+     1147.0,
+     1546.0,
+     1221.0,
+     1579.0
+    ],
+    "confianza": 0.9999939203262329
+   },
+   {
+    "texto": "Civiles",
+    "caja": [
+     1271.0,
+     1547.0,
+     1357.0,
+     1582.0
+    ],
+    "confianza": 0.999991774559021
+   },
+   {
+    "texto": "PNP/",
+    "caja": [
+     1418.0,
+     1531.0,
+     1489.0,
+     1568.0
+    ],
+    "confianza": 0.9999816417694092
+   }
+  ]
+ },
+ {
+  "renglon": 41,
+  "texto": "FFAA | FFAA",
+  "fragmentos": [
+   {
+    "texto": "FFAA",
+    "caja": [
+     1018.0,
+     1562.0,
+     1087.0,
+     1592.0
+    ],
+    "confianza": 0.9999760389328003
+   },
+   {
+    "texto": "FFAA",
+    "caja": [
+     1418.0,
+     1569.0,
+     1487.0,
+     1599.0
+    ],
+    "confianza": 0.9999926686286926
+   }
+  ]
+ },
+ {
+  "renglon": 42,
+  "texto": "TOTAL",
+  "fragmentos": [
+   {
+    "texto": "TOTAL",
+    "caja": [
+     122.0,
+     1585.0,
+     212.0,
+     1619.0
+    ],
+    "confianza": 0.9999950528144836
+   }
+  ]
+ },
+ {
+  "renglon": 43,
+  "texto": "1 | 1",
+  "fragmentos": [
+   {
+    "texto": "1",
+    "caja": [
+     1172.0,
+     1605.0,
+     1194.0,
+     1633.0
+    ],
+    "confianza": 0.9998807907104492
+   },
+   {
+    "texto": "1",
+    "caja": [
+     1304.0,
+     1607.0,
+     1326.0,
+     1635.0
+    ],
+    "confianza": 0.9999386072158813
+   }
+  ]
+ },
+ {
+  "renglon": 44,
+  "texto": "CASO: Municipalidad de Balsapuerto - Comunidad",
+  "fragmentos": [
+   {
+    "texto": "CASO: Municipalidad de Balsapuerto - Comunidad",
+    "caja": [
+     123.0,
+     1624.0,
+     681.0,
+     1660.0
+    ],
+    "confianza": 0.9886004328727722
+   }
+  ]
+ },
+ {
+  "renglon": 45,
+  "texto": "de Shawi (Loreto) | 1 | 1",
+  "fragmentos": [
+   {
+    "texto": "de Shawi (Loreto)",
+    "caja": [
+     124.0,
+     1658.0,
+     323.0,
+     1689.0
+    ],
+    "confianza": 0.9890940189361572
+   },
+   {
+    "texto": "1",
+    "caja": [
+     1172.0,
+     1657.0,
+     1193.0,
+     1684.0
+    ],
+    "confianza": 0.9998041987419128
+   },
+   {
+    "texto": "1",
+    "caja": [
+     1302.0,
+     1659.0,
+     1323.0,
+     1687.0
+    ],
+    "confianza": 0.9999445676803589
+   }
+  ]
+ },
+ {
+  "renglon": 46,
+  "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+  "fragmentos": [
+   {
+    "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+    "caja": [
+     122.0,
+     1690.0,
+     475.0,
+     1719.0
+    ],
+    "confianza": 0.9991452693939209
+   }
+  ]
+ },
+ {
+  "renglon": 47,
+  "texto": "Cuadro N° 24:",
+  "fragmentos": [
+   {
+    "texto": "Cuadro N° 24:",
+    "caja": [
+     730.0,
+     1776.0,
+     904.0,
+     1804.0
+    ],
+    "confianza": 0.9859302043914795
+   }
+  ]
+ },
+ {
+  "renglon": 48,
+  "texto": "PERÚ: HERIDOS EN CONFLICTOS SOCIALES, FEBRERO 2025-26",
+  "fragmentos": [
+   {
+    "texto": "PERÚ: HERIDOS EN CONFLICTOS SOCIALES, FEBRERO 2025-26",
+    "caja": [
+     436.0,
+     1803.0,
+     1195.0,
+     1849.0
+    ],
+    "confianza": 0.9924562573432922
+   }
+  ]
+ },
+ {
+  "renglon": 49,
+  "texto": "(Número de casos)",
+  "fragmentos": [
+   {
+    "texto": "(Número de casos)",
+    "caja": [
+     697.0,
+     1845.0,
+     934.0,
+     1884.0
+    ],
+    "confianza": 0.9722594022750854
+   }
+  ]
+ },
+ {
+  "renglon": 50,
+  "texto": "2025 | 2026",
+  "fragmentos": [
+   {
+    "texto": "2025",
+    "caja": [
+     691.0,
+     1895.0,
+     756.0,
+     1925.0
+    ],
+    "confianza": 0.9999992251396179
+   },
+   {
+    "texto": "2026",
+    "caja": [
+     1248.0,
+     1904.0,
+     1316.0,
+     1934.0
+    ],
+    "confianza": 0.9999990463256836
+   }
+  ]
+ },
+ {
+  "renglon": 51,
+  "texto": "Feb | Mar | Abr | May | Jun | Jul | Ago | Set | Oct | Nov | Dic | Ene | Feb",
+  "fragmentos": [
+   {
+    "texto": "Feb",
+    "caja": [
+     271.0,
+     1928.0,
+     325.0,
+     1960.0
+    ],
+    "confianza": 0.9999976754188538
+   },
+   {
+    "texto": "Mar",
+    "caja": [
+     353.0,
+     1931.0,
+     413.0,
+     1962.0
+    ],
+    "confianza": 0.9999895095825195
+   },
+   {
+    "texto": "Abr",
+    "caja": [
+     442.0,
+     1931.0,
+     495.0,
+     1964.0
+    ],
+    "confianza": 0.9999942183494568
+   },
+   {
+    "texto": "May",
+    "caja": [
+     519.0,
+     1931.0,
+     587.0,
+     1969.0
+    ],
+    "confianza": 0.9999826550483704
+   },
+   {
+    "texto": "Jun",
+    "caja": [
+     610.0,
+     1933.0,
+     662.0,
+     1968.0
+    ],
+    "confianza": 0.999993622303009
+   },
+   {
+    "texto": "Jul",
+    "caja": [
+     701.0,
+     1935.0,
+     744.0,
+     1968.0
+    ],
+    "confianza": 0.9999442100524902
+   },
+   {
+    "texto": "Ago",
+    "caja": [
+     779.0,
+     1937.0,
+     838.0,
+     1973.0
+    ],
+    "confianza": 0.9999482035636902
+   },
+   {
+    "texto": "Set",
+    "caja": [
+     869.0,
+     1938.0,
+     918.0,
+     1970.0
+    ],
+    "confianza": 0.9999914765357971
+   },
+   {
+    "texto": "Oct",
+    "caja": [
+     953.0,
+     1939.0,
+     1005.0,
+     1971.0
+    ],
+    "confianza": 0.9999756813049316
+   },
+   {
+    "texto": "Nov",
+    "caja": [
+     1035.0,
+     1941.0,
+     1093.0,
+     1972.0
+    ],
+    "confianza": 0.9999449253082275
+   },
+   {
+    "texto": "Dic",
+    "caja": [
+     1125.0,
+     1942.0,
+     1173.0,
+     1974.0
+    ],
+    "confianza": 0.99998539686203
+   },
+   {
+    "texto": "Ene",
+    "caja": [
+     1207.0,
+     1944.0,
+     1260.0,
+     1975.0
+    ],
+    "confianza": 0.9999162554740906
+   },
+   {
+    "texto": "Feb",
+    "caja": [
+     1298.0,
+     1944.0,
+     1350.0,
+     1976.0
+    ],
+    "confianza": 0.9999980330467224
+   }
+  ]
+ },
+ {
+  "renglon": 52,
+  "texto": "1 | 21 | 14 | 23 | 3 | 131 | 1 | 7 | 1",
+  "fragmentos": [
+   {
+    "texto": "1",
+    "caja": [
+     287.0,
+     1971.0,
+     309.0,
+     1999.0
+    ],
+    "confianza": 0.9999392032623291
+   },
+   {
+    "texto": "21",
+    "caja": [
+     448.0,
+     1972.0,
+     486.0,
+     2002.0
+    ],
+    "confianza": 0.9999908804893494
+   },
+   {
+    "texto": "14",
+    "caja": [
+     619.0,
+     1975.0,
+     657.0,
+     2005.0
+    ],
+    "confianza": 0.9999950528144836
+   },
+   {
+    "texto": "23",
+    "caja": [
+     703.0,
+     1976.0,
+     741.0,
+     2006.0
+    ],
+    "confianza": 0.9999986290931702
+   },
+   {
+    "texto": "3",
+    "caja": [
+     796.0,
+     1979.0,
+     818.0,
+     2007.0
+    ],
+    "confianza": 0.9999966621398926
+   },
+   {
+    "texto": "131",
+    "caja": [
+     950.0,
+     1976.0,
+     1003.0,
+     2011.0
+    ],
+    "confianza": 0.9999918341636658
+   },
+   {
+    "texto": "1",
+    "caja": [
+     1051.0,
+     1982.0,
+     1075.0,
+     2013.0
+    ],
+    "confianza": 0.9999356269836426
+   },
+   {
+    "texto": "7",
+    "caja": [
+     1228.0,
+     1995.0,
+     1244.0,
+     2013.0
+    ],
+    "confianza": 0.45489510893821716
+   },
+   {
+    "texto": "1",
+    "caja": [
+     1314.0,
+     1986.0,
+     1339.0,
+     2016.0
+    ],
+    "confianza": 0.9999639987945557
+   }
+  ]
+ },
+ {
+  "renglon": 53,
+  "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+  "fragmentos": [
+   {
+    "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+    "caja": [
+     260.0,
+     2013.0,
+     622.0,
+     2043.0
+    ],
+    "confianza": 0.9991244077682495
+   }
+  ]
+ },
+ {
+  "renglon": 54,
+  "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 97",
+  "fragmentos": [
+   {
+    "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD - DEFENSORÍA DEL PUEBLO 97",
+    "caja": [
+     179.0,
+     2172.0,
+     1485.0,
+     2229.0
+    ],
+    "confianza": 0.9897108674049377
+   }
+  ]
+ }
+]

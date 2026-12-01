@@ -1,0 +1,10 @@
+radio,provincia,archivo,minuto,minuto_fin,tipo,tema,lugar,cita_literal,nota
+Radio Super Stereo,Andahuaylas,20261130-2114_andahuaylas-radio-super-stereo.mp3,00:00,00:15,musica,canción (final de un tema),,,La grabación empieza a mitad de una canción
+Radio Super Stereo,Andahuaylas,20261130-2114_andahuaylas-radio-super-stereo.mp3,00:15,00:30,musica,tramo instrumental,,,Whisper no detectó voz
+Radio Super Stereo,Andahuaylas,20261130-2114_andahuaylas-radio-super-stereo.mp3,00:30,03:00,musica,canción,,,"En 01:44 Whisper transcribió una frase suelta (""¡Adiós, Sergio!"") seguida de 15 s sin texto: probablemente inventada sobre la música o parte de la canción"
+Radio Super Stereo,Andahuaylas,20261130-2114_andahuaylas-radio-super-stereo.mp3,03:00,05:09,musica,canción,,,Enlaza con la anterior sin locución
+Radio Phallcha Challhuahuacho,Cotabambas,20261130-2114_cotabambas-radio-phallcha-challhuahuacho.mp3,00:00,00:19,musica,presentación hablada de la canción,,,"Frase de presentación del tema; no se distingue si es el locutor o parte de la grabación"
+Radio Phallcha Challhuahuacho,Cotabambas,20261130-2114_cotabambas-radio-phallcha-challhuahuacho.mp3,00:19,04:31,musica,canción,,,"Incluye frases habladas y dedicatorias (01:37-01:58, 03:04-03:21, 03:49-04:26) típicas de las grabaciones de folclor; se tratan como parte de la canción, no como locución"
+Radio Phallcha Challhuahuacho,Cotabambas,20261130-2114_cotabambas-radio-phallcha-challhuahuacho.mp3,04:31,04:47,musica,tramo instrumental,,,Whisper no detectó voz
+Radio Phallcha Challhuahuacho,Cotabambas,20261130-2114_cotabambas-radio-phallcha-challhuahuacho.mp3,04:47,04:55,publicidad,identificación de la emisora,,¡Falta 99.1 FM!,"Cuña de la propia radio; ""Falta"" es probablemente ""Phallcha"" mal transcrito"
+Radio Phallcha Challhuahuacho,Cotabambas,20261130-2114_cotabambas-radio-phallcha-challhuahuacho.mp3,04:55,05:10,musica,tramo instrumental,,,Whisper no detectó voz

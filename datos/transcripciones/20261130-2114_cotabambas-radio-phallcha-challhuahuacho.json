@@ -1,0 +1,346 @@
+{
+ "audio": "20261130-2114_cotabambas-radio-phallcha-challhuahuacho.mp3",
+ "modelo": "large-v3-turbo",
+ "duracion": 309.7,
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 19.3,
+   "texto": "Y aquí está, la búdica, Luz, Jenny, de los antes, original",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.554
+  },
+  {
+   "inicio": 19.3,
+   "fin": 27.9,
+   "texto": "Amarte no pude amor, quererte tampoco",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.196
+  },
+  {
+   "inicio": 27.9,
+   "fin": 33.4,
+   "texto": "Porque tú tienes tu familia, que yo soy aún solterita",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.196
+  },
+  {
+   "inicio": 33.4,
+   "fin": 38.6,
+   "texto": "Por eso no puedo amarte, búscate contra amarte",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.196
+  },
+  {
+   "inicio": 38.6,
+   "fin": 44.9,
+   "texto": "No me mientas, no te niegues, tú tienes tu esposa",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.196
+  },
+  {
+   "inicio": 44.9,
+   "fin": 50.2,
+   "texto": "No quiero más obligaciones, tampoco quiero que me insistas",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.125
+  },
+  {
+   "inicio": 50.2,
+   "fin": 55.2,
+   "texto": "Porque tú tienes tus hijos, yo no quiero ser la otra",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.125
+  },
+  {
+   "inicio": 55.2,
+   "fin": 63.3,
+   "texto": "Yo no quiero estar en lágrimas de tus hijos",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.125
+  },
+  {
+   "inicio": 63.3,
+   "fin": 68.2,
+   "texto": "Tampoco quiero verlos llorando y sufriendo",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.125
+  },
+  {
+   "inicio": 68.2,
+   "fin": 74.9,
+   "texto": "Yo no quiero estar en las griñas de tu esposa",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.222
+  },
+  {
+   "inicio": 74.9,
+   "fin": 79.8,
+   "texto": "Tampoco quiero verla llorando y sintiendo",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.222
+  },
+  {
+   "inicio": 79.8,
+   "fin": 82.8,
+   "texto": "Búscate otra amante",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.222
+  },
+  {
+   "inicio": 82.8,
+   "fin": 89.6,
+   "texto": "Con el respeto que te mereces",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.222
+  },
+  {
+   "inicio": 89.6,
+   "fin": 92.4,
+   "texto": "Yo no quiero ser la otra",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.222
+  },
+  {
+   "inicio": 92.4,
+   "fin": 97.6,
+   "texto": "Búscate, búscate otra amante",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.222
+  },
+  {
+   "inicio": 97.6,
+   "fin": 105.5,
+   "texto": "Bien dicho Luciani",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.369
+  },
+  {
+   "inicio": 105.5,
+   "fin": 109.1,
+   "texto": "Puedes titular",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.369
+  },
+  {
+   "inicio": 109.1,
+   "fin": 115.0,
+   "texto": "Y te haces respetar",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.369
+  },
+  {
+   "inicio": 115.0,
+   "fin": 118.4,
+   "texto": "Porque tienes tu orgullo",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.369
+  },
+  {
+   "inicio": 118.4,
+   "fin": 122.4,
+   "texto": "Y te valoras como una gran mujer",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.369
+  },
+  {
+   "inicio": 122.4,
+   "fin": 128.8,
+   "texto": "Amarte no pude amor, querértelo",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.163
+  },
+  {
+   "inicio": 128.8,
+   "fin": 134.9,
+   "texto": "Porque tú tienes tu familia y yo soy aún solterita",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.163
+  },
+  {
+   "inicio": 134.9,
+   "fin": 140.0,
+   "texto": "Por eso no puedo amarte, búscate otra amarte",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.163
+  },
+  {
+   "inicio": 140.0,
+   "fin": 146.3,
+   "texto": "No me mientas, no te niegues, tú tienes tu esposa",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.163
+  },
+  {
+   "inicio": 146.3,
+   "fin": 151.7,
+   "texto": "No quiero más obligaciones, tampoco quiero que me insistas",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.163
+  },
+  {
+   "inicio": 151.7,
+   "fin": 156.7,
+   "texto": "Porque tú tienes tus hijos, yo no quiero ser la otra",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.125
+  },
+  {
+   "inicio": 156.7,
+   "fin": 164.8,
+   "texto": "Yo no quiero estar en lágrimas de tus hijos",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.125
+  },
+  {
+   "inicio": 164.8,
+   "fin": 169.7,
+   "texto": "Tampoco quiero verlos llorando y sufriendo",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.125
+  },
+  {
+   "inicio": 169.7,
+   "fin": 176.4,
+   "texto": "Yo no quiero estar en lágrimas de tu esposa",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.125
+  },
+  {
+   "inicio": 176.4,
+   "fin": 181.2,
+   "texto": "Tampoco quiero verla llorando y sintiendo",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.433
+  },
+  {
+   "inicio": 181.2,
+   "fin": 184.0,
+   "texto": "Búscate otra amante",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.433
+  },
+  {
+   "inicio": 184.0,
+   "fin": 188.5,
+   "texto": "¡Ataca, ataca!",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.433
+  },
+  {
+   "inicio": 190.8,
+   "fin": 192.7,
+   "texto": "¡Vamos muchachos, vamos!",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.433
+  },
+  {
+   "inicio": 195.4,
+   "fin": 196.9,
+   "texto": "¡Los Ángeles!",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.433
+  },
+  {
+   "inicio": 198.4,
+   "fin": 199.6,
+   "texto": "¡Del folclor!",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.433
+  },
+  {
+   "inicio": 201.6,
+   "fin": 204.8,
+   "texto": "¡Siempre líderes!",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.433
+  },
+  {
+   "inicio": 204.8,
+   "fin": 215.5,
+   "texto": "Yo no quiero estar en lágrimas de tus hijos, tampoco quiero verlo llorando y sufriendo",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.159
+  },
+  {
+   "inicio": 215.5,
+   "fin": 227.0,
+   "texto": "Yo no quiero estar en lágrimas de tu esposa, tampoco quiero verla llorando y sufriendo",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.159
+  },
+  {
+   "inicio": 227.0,
+   "fin": 229.7,
+   "texto": "Búscate otra amante",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.159
+  },
+  {
+   "inicio": 229.7,
+   "fin": 233.8,
+   "texto": "Este es el sentimiento",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.159
+  },
+  {
+   "inicio": 233.8,
+   "fin": 239.1,
+   "texto": "De ángel con angelipa y con cariño y amor",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.377
+  },
+  {
+   "inicio": 239.1,
+   "fin": 245.0,
+   "texto": "Para ti, sol y mar, el rey",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.377
+  },
+  {
+   "inicio": 245.0,
+   "fin": 248.7,
+   "texto": "Eso",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.377
+  },
+  {
+   "inicio": 248.7,
+   "fin": 257.1,
+   "texto": "En el cielo, Tomás y Cupertino Lima",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.377
+  },
+  {
+   "inicio": 257.1,
+   "fin": 266.1,
+   "texto": "Y como goza el doctor Walter Chascaqui Bautista",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.324
+  },
+  {
+   "inicio": 266.1,
+   "fin": 271.1,
+   "texto": "Muévete, muévete, muévete, muévete",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.324
+  },
+  {
+   "inicio": 287.1,
+   "fin": 295.7,
+   "texto": "¡Falta 99.1 FM!",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.548
+  }
+ ],
+ "sin_voz": [
+  {
+   "inicio": 271.1,
+   "fin": 287.1
+  },
+  {
+   "inicio": 295.7,
+   "fin": 309.7
+  }
+ ]
+}

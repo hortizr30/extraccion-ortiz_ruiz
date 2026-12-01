@@ -1,0 +1,573 @@
+{
+ "audio": "20261130-2114_andahuaylas-radio-super-stereo.mp3",
+ "modelo": "large-v3-turbo",
+ "duracion": 308.7,
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 7.1,
+   "texto": "Tantas cosas lindas, tantas cosas buenas, el amor se ha terminado",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.325
+  },
+  {
+   "inicio": 7.1,
+   "fin": 15.4,
+   "texto": "Se calentaron los metales, se son tentación, acuerda",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.325
+  },
+  {
+   "inicio": 30.0,
+   "fin": 39.4,
+   "texto": "Y no es que no te quiera, pero no te necesito",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.152
+  },
+  {
+   "inicio": 39.4,
+   "fin": 44.5,
+   "texto": "Ahora que estoy más buena, que triste que estás solito",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.152
+  },
+  {
+   "inicio": 44.5,
+   "fin": 47.1,
+   "texto": "Y le dije no, no es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.152
+  },
+  {
+   "inicio": 47.1,
+   "fin": 49.4,
+   "texto": "Baby, qué pena, pero es a mi manera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.152
+  },
+  {
+   "inicio": 49.4,
+   "fin": 52.1,
+   "texto": "Y le dije no, no es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.152
+  },
+  {
+   "inicio": 52.1,
+   "fin": 54.4,
+   "texto": "Voy a ponerte en la lista de espera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.152
+  },
+  {
+   "inicio": 54.4,
+   "fin": 57.1,
+   "texto": "Y le dije no, no es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.152
+  },
+  {
+   "inicio": 57.1,
+   "fin": 59.4,
+   "texto": "Baby, qué pena, pero es a mi manera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.152
+  },
+  {
+   "inicio": 59.4,
+   "fin": 62.1,
+   "texto": "Dije no, no es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.292
+  },
+  {
+   "inicio": 62.1,
+   "fin": 64.4,
+   "texto": "Voy a ponerte en la lista de espera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.292
+  },
+  {
+   "inicio": 64.4,
+   "fin": 67.8,
+   "texto": "Ahora siéntate y quédate esperando",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.292
+  },
+  {
+   "inicio": 67.8,
+   "fin": 70.2,
+   "texto": "No hagas ganas como que tú no has rotundado",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.292
+  },
+  {
+   "inicio": 70.2,
+   "fin": 72.5,
+   "texto": "De mi paciencia y te estaba aprovechando",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.292
+  },
+  {
+   "inicio": 72.5,
+   "fin": 74.7,
+   "texto": "Tú me fallaste, tú todo va a terminar",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.292
+  },
+  {
+   "inicio": 74.7,
+   "fin": 87.2,
+   "texto": "Ya no más, ya no es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.292
+  },
+  {
+   "inicio": 87.2,
+   "fin": 89.4,
+   "texto": "Baby, qué pena, pero es de mi manera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.292
+  },
+  {
+   "inicio": 89.4,
+   "fin": 92.1,
+   "texto": "Y le dije no, no es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.196
+  },
+  {
+   "inicio": 92.1,
+   "fin": 94.4,
+   "texto": "Voy a ponerte en la lista de espera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.196
+  },
+  {
+   "inicio": 94.4,
+   "fin": 97.1,
+   "texto": "Y le dije no, no es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.196
+  },
+  {
+   "inicio": 97.1,
+   "fin": 99.4,
+   "texto": "Te dije pena pero es a mi manera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.196
+  },
+  {
+   "inicio": 99.4,
+   "fin": 102.2,
+   "texto": "Y le dije no, no es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.196
+  },
+  {
+   "inicio": 102.2,
+   "fin": 104.5,
+   "texto": "Voy a ponerte en la lista de espera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.196
+  },
+  {
+   "inicio": 104.5,
+   "fin": 115.0,
+   "texto": "¡Adiós, Sergio!",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.196
+  },
+  {
+   "inicio": 119.4,
+   "fin": 127.8,
+   "texto": "Vete bien lejos porque ya no te quiero ver",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 127.8,
+   "fin": 130.0,
+   "texto": "Sigue tu viaje con otra mujer",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 130.0,
+   "fin": 131.3,
+   "texto": "Que yo sigo en la mía",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 131.3,
+   "fin": 132.5,
+   "texto": "Olor a Chanel",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 132.5,
+   "fin": 134.5,
+   "texto": "Que ya muy tarde fracasaste",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 134.5,
+   "fin": 137.0,
+   "texto": "Yo lo quedo de mi vida a toda hora",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 137.0,
+   "fin": 139.7,
+   "texto": "Lo que mereces es que en ti te jodas",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 139.7,
+   "fin": 140.8,
+   "texto": "Esto se acabó",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 140.8,
+   "fin": 142.6,
+   "texto": "Ya no creo en el amor",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 142.6,
+   "fin": 144.5,
+   "texto": "Sin ti yo soy la ganadora",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 144.5,
+   "fin": 145.7,
+   "texto": "Dile que no",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 145.7,
+   "fin": 147.3,
+   "texto": "No es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 147.3,
+   "fin": 149.5,
+   "texto": "Baby, qué pena, pero es a mi manera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.171
+  },
+  {
+   "inicio": 149.5,
+   "fin": 152.2,
+   "texto": "Y le dije no, no es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.171
+  },
+  {
+   "inicio": 152.2,
+   "fin": 154.5,
+   "texto": "Voy a ponerte en la lista de espera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.171
+  },
+  {
+   "inicio": 154.5,
+   "fin": 157.3,
+   "texto": "Y le dije no, no es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.171
+  },
+  {
+   "inicio": 157.3,
+   "fin": 159.5,
+   "texto": "Baby, qué pena, pero es a mi manera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.171
+  },
+  {
+   "inicio": 159.5,
+   "fin": 162.2,
+   "texto": "Y le dije no, no es como tú quieras",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.171
+  },
+  {
+   "inicio": 162.2,
+   "fin": 164.5,
+   "texto": "Voy a ponerte en la lista de espera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.171
+  },
+  {
+   "inicio": 164.5,
+   "fin": 165.7,
+   "texto": "Y le dije no",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.171
+  },
+  {
+   "inicio": 165.7,
+   "fin": 170.8,
+   "texto": "Y le dije no",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.171
+  },
+  {
+   "inicio": 170.8,
+   "fin": 174.3,
+   "texto": "¿Qué hay conmigo? No, no, no, no, no",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.171
+  },
+  {
+   "inicio": 174.3,
+   "fin": 175.7,
+   "texto": "Y le dije no",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.171
+  },
+  {
+   "inicio": 175.7,
+   "fin": 177.6,
+   "texto": "Me puse en una lista de espera",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 177.6,
+   "fin": 180.2,
+   "texto": "Ahora la que manda soy yo",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 180.2,
+   "fin": 183.1,
+   "texto": "No te necesito, sigue tu camino",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 183.1,
+   "fin": 186.0,
+   "texto": "Es que ya tu piel mi cuerpo borró",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 186.0,
+   "fin": 197.5,
+   "texto": "Tenemos que estar locos",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 197.5,
+   "fin": 199.3,
+   "texto": "Para jugar con fuego",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 199.3,
+   "fin": 204.1,
+   "texto": "Tú y yo sabíamos que eso no era nada serio",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.233
+  },
+  {
+   "inicio": 204.1,
+   "fin": 207.7,
+   "texto": "Pero la noche no nos alcanzó",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.263
+  },
+  {
+   "inicio": 207.7,
+   "fin": 210.3,
+   "texto": "La locura es lo que sucedió",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.263
+  },
+  {
+   "inicio": 210.3,
+   "fin": 214.1,
+   "texto": "Este será nuestro secreto",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.263
+  },
+  {
+   "inicio": 214.1,
+   "fin": 216.8,
+   "texto": "Cuando tú lo hagas con él",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.263
+  },
+  {
+   "inicio": 216.8,
+   "fin": 219.5,
+   "texto": "Acuérdate de mí",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.263
+  },
+  {
+   "inicio": 219.5,
+   "fin": 223.8,
+   "texto": "Piensa en todo lo que te quise sentir",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.263
+  },
+  {
+   "inicio": 223.8,
+   "fin": 226.7,
+   "texto": "Cuando tú lo hagas con él",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.263
+  },
+  {
+   "inicio": 226.7,
+   "fin": 229.1,
+   "texto": "Acuérdate de mí",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.263
+  },
+  {
+   "inicio": 229.1,
+   "fin": 231.7,
+   "texto": "Que cuando él te besa",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.263
+  },
+  {
+   "inicio": 231.7,
+   "fin": 233.9,
+   "texto": "Me besa a mí",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.263
+  },
+  {
+   "inicio": 233.9,
+   "fin": 239.5,
+   "texto": "Cuando estés con él, con él, te vas a acordar de mí, de mí",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.156
+  },
+  {
+   "inicio": 239.5,
+   "fin": 245.4,
+   "texto": "Porque sus labios serán mis labios y pensarás en mí, baby",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.156
+  },
+  {
+   "inicio": 245.4,
+   "fin": 249.4,
+   "texto": "Cuando estés con él, con él, te vas a acordar de mí, de mí",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.156
+  },
+  {
+   "inicio": 249.4,
+   "fin": 255.6,
+   "texto": "Baby, yo nunca te olvidaré, yo nunca te olvidaré",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.156
+  },
+  {
+   "inicio": 255.6,
+   "fin": 259.2,
+   "texto": "Jamás yo te voy a molestar, jamás",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.156
+  },
+  {
+   "inicio": 259.2,
+   "fin": 264.0,
+   "texto": "Pero si me quieres ver, tú sabes dónde llamar",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.129
+  },
+  {
+   "inicio": 264.0,
+   "fin": 268.0,
+   "texto": "Si te quieres escapar, quieres probar de nuevo",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.129
+  },
+  {
+   "inicio": 268.0,
+   "fin": 273.5,
+   "texto": "Puedes hacerlo sin miedo, será nuestro secreto",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.129
+  },
+  {
+   "inicio": 273.5,
+   "fin": 278.6,
+   "texto": "Cuando tú lo hagas con él, acuérdate de mí",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.129
+  },
+  {
+   "inicio": 278.6,
+   "fin": 283.3,
+   "texto": "Piensa en todo lo que te hice sentir",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.129
+  },
+  {
+   "inicio": 283.3,
+   "fin": 288.4,
+   "texto": "Cuando tú lo hagas con él, acuérdate de mí",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.129
+  },
+  {
+   "inicio": 288.4,
+   "fin": 293.6,
+   "texto": "Que cuando él te bese, me beses a mí",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.128
+  },
+  {
+   "inicio": 293.6,
+   "fin": 298.8,
+   "texto": "Cuando estés con él, con él, te vas a acordar de mí, de mí",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.128
+  },
+  {
+   "inicio": 298.8,
+   "fin": 304.3,
+   "texto": "Porque sus labios serán mis labios y pensarás en mí",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.128
+  },
+  {
+   "inicio": 304.3,
+   "fin": 308.7,
+   "texto": "Cuando estés con él, con él, te vas a acordar de mí, de mí",
+   "prob_sin_voz": 0.0,
+   "confianza_media": -0.128
+  }
+ ],
+ "sin_voz": [
+  {
+   "inicio": 15.4,
+   "fin": 30.0
+  }
+ ]
+}
